@@ -51,11 +51,15 @@ class OCPMonitorCreator:
         try:
             logger.info(f"Connecting to Uptime Kuma: {UPTIME_KUMA_URL}")
             self.api = UptimeKumaApi(UPTIME_KUMA_URL)
+            logger.info("API instance created, attempting login...")
             self.api.login(USERNAME, PASSWORD)
             logger.info("✅ Successfully connected to Uptime Kuma")
             return True
         except Exception as e:
             logger.error(f"❌ Failed to connect to Uptime Kuma: {e}")
+            logger.error(f"Exception type: {type(e).__name__}")
+            import traceback
+            logger.error(f"Full traceback: {traceback.format_exc()}")
             return False
     
     def clean_slate_sync(self) -> None:
@@ -179,16 +183,13 @@ class OCPMonitorCreator:
                         
                     values = line.split(CSV_SEPARATOR)
                     
-                    if len(values) >= 4:  # En az 4 sütun olmalı
+                    if len(values) >= 5:  # 5 sütun gerekli: clusterName, domain, appsVip, apiVip, group
                         cluster = {
                             'clusterName': values[0].strip(),
                             'domain': values[1].strip(),
                             'appsVip': values[2].strip(),
                             'apiVip': values[3].strip(),
-                            'tag_env': values[4].strip() if len(values) > 4 else '',
-                            'group': values[5].strip() if len(values) > 5 else '',
-                            'bastionIp': values[6].strip() if len(values) > 6 else '',
-                            'odfMax': values[7].strip() if len(values) > 7 else ''
+                            'group': values[4].strip()
                         }
                         clusters.append(cluster)
                         logger.debug(f"Parsed cluster: {cluster['clusterName']}")
@@ -248,12 +249,12 @@ class OCPMonitorCreator:
             logger.error(f"❌ Failed to create top-level group: {e}")
             return None
     
-    def create_or_get_parent_group(self, env_name: str, top_level_group_id: Optional[int] = None) -> Optional[int]:
-        """Environment parent group oluştur veya mevcut olanını al"""
-        parent_group_name = f"{env_name} Openshift Clusters"
+    def create_or_get_parent_group(self, group_name: str, top_level_group_id: Optional[int] = None) -> Optional[int]:
+        """Parent group oluştur veya mevcut olanını al (CSV'deki group sütunundan)"""
+        parent_group_name = group_name
         
-        if env_name in self.created_parent_groups:
-            return self.created_parent_groups[env_name]
+        if group_name in self.created_parent_groups:
+            return self.created_parent_groups[group_name]
         
         try:
             # CLEAN SLATE modunda mevcut grup kontrolü yapma - her zaman yeni oluştur
@@ -261,7 +262,7 @@ class OCPMonitorCreator:
                 existing_groups = self.api.get_monitors()
                 for monitor in existing_groups:
                     if monitor.get('type') == 'group' and monitor.get('name') == parent_group_name:
-                        self.created_parent_groups[env_name] = monitor['id']
+                        self.created_parent_groups[group_name] = monitor['id']
                         logger.info(f"📁 Found existing parent group: {parent_group_name} (ID: {monitor['id']})")
                         return monitor['id']
             
@@ -269,7 +270,7 @@ class OCPMonitorCreator:
             parent_group_config = {
                 'type': MonitorType.GROUP,
                 'name': parent_group_name,
-                'description': f"Environment: {env_name} OpenShift Clusters"
+                'description': f"OpenShift Clusters Group: {group_name}"
             }
             
             # Top-level group varsa ekle
@@ -290,12 +291,12 @@ class OCPMonitorCreator:
             else:
                 parent_group_id = parent_group_result
             
-            self.created_parent_groups[env_name] = parent_group_id
+            self.created_parent_groups[group_name] = parent_group_id
             logger.info(f"📁 Created new parent group: {parent_group_name} (ID: {parent_group_id})")
             return parent_group_id
             
         except Exception as e:
-            logger.error(f"❌ Failed to create parent group for {env_name}: {e}")
+            logger.error(f"❌ Failed to create parent group for {group_name}: {e}")
             return None
     
     def create_or_get_group(self, cluster_name: str, parent_group_id: Optional[int] = None) -> Optional[int]:
@@ -386,7 +387,7 @@ class OCPMonitorCreator:
         domain = cluster['domain']
         apps_vip = cluster['appsVip']
         api_vip = cluster['apiVip']
-        tag_env = cluster['tag_env']
+        group_name = cluster['group']  # CSV'deki group sütunundan al
         
         logger.info(f"🚀 Creating monitors for cluster: {cluster_name}")
         
@@ -396,10 +397,10 @@ class OCPMonitorCreator:
             logger.error(f"❌ Cannot create top-level group")
             return {}
         
-        # Environment parent group oluştur (top-level group'un altında)
-        parent_group_id = self.create_or_get_parent_group(tag_env, top_level_group_id)
+        # Parent group oluştur (CSV'deki group sütunundan)
+        parent_group_id = self.create_or_get_parent_group(group_name, top_level_group_id)
         if not parent_group_id:
-            logger.error(f"❌ Cannot create parent group for environment: {tag_env}")
+            logger.error(f"❌ Cannot create parent group: {group_name}")
             return {}
         
         # Cluster grubu oluştur (parent group'un altında)

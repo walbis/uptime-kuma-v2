@@ -708,3 +708,128 @@
 2025-10-25 02:06:56,334 - INFO - Total monitors created: 8/8
 2025-10-25 02:06:56,334 - INFO - Success rate: 100.0%
 2025-10-25 02:06:56,334 - INFO - 🎉 All monitors created successfully!
+2025-10-26 19:08:09,581 - INFO - 🎯 Starting OpenShift Monitor Creation Process
+2025-10-26 19:08:09,581 - INFO - CSV headers: ['clusterName', 'domain', 'appsVip', 'apiVip', 'tag:env', 'group', 'bastionIp', 'odfMax']
+2025-10-26 19:08:09,581 - INFO - ✅ Successfully read 2 clusters from CSV
+2025-10-26 19:08:09,581 - INFO - Connecting to Uptime Kuma: http://localhost:3001
+2025-10-26 19:08:09,764 - INFO - ✅ Successfully connected to Uptime Kuma
+2025-10-26 19:08:09,764 - INFO - 🧹 Starting clean slate synchronization...
+2025-10-26 19:08:09,965 - INFO - 📁 Found 'Openshift Clusters' group (ID: 44)
+2025-10-26 19:08:09,965 - INFO - 🧹 Found 12 items to clean under 'Openshift Clusters'
+2025-10-26 19:08:09,965 - INFO - 🗑️ Deleting 8 monitors...
+2025-10-26 19:08:10,195 - INFO - 🗑️ Deleted monitor: tberkay22 API-LB (ID: 109)
+2025-10-26 19:08:10,408 - INFO - 🗑️ Deleted monitor: tberkay22 API-vIP (ID: 110)
+2025-10-26 19:08:10,619 - INFO - 🗑️ Deleted monitor: tberkay22 APPS-LB (ID: 111)
+2025-10-26 19:08:10,829 - INFO - 🗑️ Deleted monitor: tberkay22 APPS-vIP (ID: 112)
+2025-10-26 19:08:11,038 - INFO - 🗑️ Deleted monitor: psevda12 API-LB (ID: 115)
+2025-10-26 19:08:11,248 - INFO - 🗑️ Deleted monitor: psevda12 API-vIP (ID: 116)
+2025-10-26 19:08:11,461 - INFO - 🗑️ Deleted monitor: psevda12 APPS-LB (ID: 117)
+2025-10-26 19:08:11,671 - INFO - 🗑️ Deleted monitor: psevda12 APPS-vIP (ID: 118)
+2025-10-26 19:08:11,671 - INFO - 🗑️ Deleting 4 groups...
+2025-10-26 19:08:11,881 - INFO - 🗑️ Deleted group: test Openshift Clusters (ID: 107, depth: 2)
+2025-10-26 19:08:12,092 - INFO - 🗑️ Deleted group: prod Openshift Clusters (ID: 113, depth: 2)
+2025-10-26 19:08:12,301 - INFO - 🗑️ Deleted group: tberkay22 (ID: 108, depth: 1)
+2025-10-26 19:08:12,511 - INFO - 🗑️ Deleted group: psevda12 (ID: 114, depth: 1)
+2025-10-26 19:08:12,511 - INFO - ✅ Clean slate deletion completed: 8 monitors + 4 groups
+2025-10-26 19:08:12,511 - INFO - ✅ Clean slate completed - ready for fresh creation
+2025-10-26 19:08:12,511 - INFO - 🔄 Processing cluster 1/2: tberkay22
+2025-10-26 19:08:12,511 - INFO - 🚀 Creating monitors for cluster: tberkay22
+2025-10-26 19:08:12,712 - INFO - 📁 Found existing top-level group: Openshift Clusters (ID: 44)
+2025-10-26 19:08:13,138 - INFO - 📁 Created new parent group: Test Openshift Clusters (ID: 119)
+2025-10-26 19:08:13,549 - INFO - 📁 Created new group: tberkay22 (ID: 120)
+2025-10-26 19:08:13,960 - INFO - ✅ Created monitor: tberkay22 API-LB (ID: 121) -> https://api.tberkay22.hometest.office.local:22623/healthz
+2025-10-26 19:08:14,387 - INFO - ✅ Created monitor: tberkay22 API-vIP (ID: 122) -> https://10.10.1.11:22623/healthz
+2025-10-26 19:08:14,803 - INFO - ✅ Created monitor: tberkay22 APPS-LB (ID: 123) -> https://console-openshift-console.apps.tberkay22.hometest.office.local:1936/healthz/ready
+2025-10-26 19:08:15,215 - INFO - ✅ Created monitor: tberkay22 APPS-vIP (ID: 124) -> https://10.10.1.10:1936/healthz/ready
+2025-10-26 19:08:15,215 - INFO - 📊 Cluster tberkay22: 4/4 monitors created successfully
+2025-10-26 19:08:15,215 - INFO - ✅ Cluster tberkay22: All monitors created successfully
+2025-10-26 19:08:15,215 - INFO - Progress: 1/2 clusters processed
+2025-10-26 19:08:15,215 - INFO - 🔄 Processing cluster 2/2: psevda12
+2025-10-26 19:08:15,215 - INFO - 🚀 Creating monitors for cluster: psevda12
+2025-10-26 19:08:15,624 - INFO - 📁 Created new parent group: Prod Openshift Clusters (ID: 125)
+2025-10-26 19:08:16,035 - INFO - 📁 Created new group: psevda12 (ID: 126)
+2025-10-26 19:08:16,460 - INFO - ✅ Created monitor: psevda12 API-LB (ID: 127) -> https://api.psevda12.homeprod.ofprod.local:22623/healthz
+2025-10-26 19:08:16,872 - INFO - ✅ Created monitor: psevda12 API-vIP (ID: 128) -> https://10.11.1.2:22623/healthz
+2025-10-26 19:08:17,284 - INFO - ✅ Created monitor: psevda12 APPS-LB (ID: 129) -> https://console-openshift-console.apps.psevda12.homeprod.ofprod.local:1936/healthz/ready
+2025-10-26 19:08:17,695 - INFO - ✅ Created monitor: psevda12 APPS-vIP (ID: 130) -> https://10.11.1.1:1936/healthz/ready
+2025-10-26 19:08:17,695 - INFO - 📊 Cluster psevda12: 4/4 monitors created successfully
+2025-10-26 19:08:17,695 - INFO - ✅ Cluster psevda12: All monitors created successfully
+2025-10-26 19:08:17,695 - INFO - Progress: 2/2 clusters processed
+2025-10-26 19:08:17,696 - INFO - Disconnected from Uptime Kuma
+2025-10-26 19:08:17,696 - INFO - ============================================================
+2025-10-26 19:08:17,696 - INFO - 📊 FINAL REPORT
+2025-10-26 19:08:17,696 - INFO - ============================================================
+2025-10-26 19:08:17,696 - INFO - Total clusters processed: 2
+2025-10-26 19:08:17,696 - INFO - Successful clusters: 2
+2025-10-26 19:08:17,696 - INFO - Failed clusters: 0
+2025-10-26 19:08:17,696 - INFO - Total monitors created: 8/8
+2025-10-26 19:08:17,696 - INFO - Success rate: 100.0%
+2025-10-26 19:08:17,696 - INFO - 🎉 All monitors created successfully!
+2025-10-26 19:22:32,126 - INFO - 🎯 Starting OpenShift Monitor Creation Process
+2025-10-26 19:22:32,126 - INFO - CSV headers: ['clusterName', 'domain', 'appsVip', 'apiVip', 'group']
+2025-10-26 19:22:32,126 - INFO - ✅ Successfully read 2 clusters from CSV
+2025-10-26 19:22:32,126 - INFO - Connecting to Uptime Kuma: http://localhost:3001
+2025-10-26 19:22:42,131 - ERROR - ❌ Failed to connect to Uptime Kuma: 
+2025-10-26 19:23:53,785 - INFO - 🎯 Starting OpenShift Monitor Creation Process
+2025-10-26 19:23:53,785 - INFO - CSV headers: ['clusterName', 'domain', 'appsVip', 'apiVip', 'group']
+2025-10-26 19:23:53,785 - INFO - ✅ Successfully read 2 clusters from CSV
+2025-10-26 19:23:53,785 - INFO - Connecting to Uptime Kuma: http://localhost:3001
+2025-10-26 19:24:03,789 - ERROR - ❌ Failed to connect to Uptime Kuma: 
+2025-10-26 19:25:15,159 - INFO - 🎯 Starting OpenShift Monitor Creation Process
+2025-10-26 19:25:15,159 - INFO - CSV headers: ['clusterName', 'domain', 'appsVip', 'apiVip', 'group']
+2025-10-26 19:25:15,159 - INFO - ✅ Successfully read 2 clusters from CSV
+2025-10-26 19:25:15,159 - INFO - Connecting to Uptime Kuma: http://localhost:3001
+2025-10-26 19:25:15,163 - INFO - API instance created, attempting login...
+2025-10-26 19:25:15,300 - INFO - ✅ Successfully connected to Uptime Kuma
+2025-10-26 19:25:15,300 - INFO - 🧹 Starting clean slate synchronization...
+2025-10-26 19:25:15,501 - INFO - 📁 Found 'Openshift Clusters' group (ID: 44)
+2025-10-26 19:25:15,501 - INFO - 🧹 Found 12 items to clean under 'Openshift Clusters'
+2025-10-26 19:25:15,501 - INFO - 🗑️ Deleting 8 monitors...
+2025-10-26 19:25:15,706 - INFO - 🗑️ Deleted monitor: tberkay22 API-LB (ID: 121)
+2025-10-26 19:25:15,912 - INFO - 🗑️ Deleted monitor: tberkay22 API-vIP (ID: 122)
+2025-10-26 19:25:16,118 - INFO - 🗑️ Deleted monitor: tberkay22 APPS-LB (ID: 123)
+2025-10-26 19:25:16,327 - INFO - 🗑️ Deleted monitor: tberkay22 APPS-vIP (ID: 124)
+2025-10-26 19:25:16,532 - INFO - 🗑️ Deleted monitor: psevda12 API-LB (ID: 127)
+2025-10-26 19:25:16,738 - INFO - 🗑️ Deleted monitor: psevda12 API-vIP (ID: 128)
+2025-10-26 19:25:16,944 - INFO - 🗑️ Deleted monitor: psevda12 APPS-LB (ID: 129)
+2025-10-26 19:25:17,149 - INFO - 🗑️ Deleted monitor: psevda12 APPS-vIP (ID: 130)
+2025-10-26 19:25:17,150 - INFO - 🗑️ Deleting 4 groups...
+2025-10-26 19:25:17,355 - INFO - 🗑️ Deleted group: Test Openshift Clusters (ID: 119, depth: 2)
+2025-10-26 19:25:17,561 - INFO - 🗑️ Deleted group: Prod Openshift Clusters (ID: 125, depth: 2)
+2025-10-26 19:25:17,767 - INFO - 🗑️ Deleted group: tberkay22 (ID: 120, depth: 1)
+2025-10-26 19:25:17,973 - INFO - 🗑️ Deleted group: psevda12 (ID: 126, depth: 1)
+2025-10-26 19:25:17,973 - INFO - ✅ Clean slate deletion completed: 8 monitors + 4 groups
+2025-10-26 19:25:17,973 - INFO - ✅ Clean slate completed - ready for fresh creation
+2025-10-26 19:25:17,973 - INFO - 🔄 Processing cluster 1/2: tberkay22
+2025-10-26 19:25:17,973 - INFO - 🚀 Creating monitors for cluster: tberkay22
+2025-10-26 19:25:18,174 - INFO - 📁 Found existing top-level group: Openshift Clusters (ID: 44)
+2025-10-26 19:25:18,583 - INFO - 📁 Created new parent group: Test Openshift Clusters (ID: 131)
+2025-10-26 19:25:18,997 - INFO - 📁 Created new group: tberkay22 (ID: 132)
+2025-10-26 19:25:19,410 - INFO - ✅ Created monitor: tberkay22 API-LB (ID: 133) -> https://api.tberkay22.hometest.office.local:22623/healthz
+2025-10-26 19:25:19,822 - INFO - ✅ Created monitor: tberkay22 API-vIP (ID: 134) -> https://10.10.1.11:22623/healthz
+2025-10-26 19:25:20,232 - INFO - ✅ Created monitor: tberkay22 APPS-LB (ID: 135) -> https://console-openshift-console.apps.tberkay22.hometest.office.local:1936/healthz/ready
+2025-10-26 19:25:20,645 - INFO - ✅ Created monitor: tberkay22 APPS-vIP (ID: 136) -> https://10.10.1.10:1936/healthz/ready
+2025-10-26 19:25:20,645 - INFO - 📊 Cluster tberkay22: 4/4 monitors created successfully
+2025-10-26 19:25:20,645 - INFO - ✅ Cluster tberkay22: All monitors created successfully
+2025-10-26 19:25:20,645 - INFO - Progress: 1/2 clusters processed
+2025-10-26 19:25:20,645 - INFO - 🔄 Processing cluster 2/2: psevda12
+2025-10-26 19:25:20,645 - INFO - 🚀 Creating monitors for cluster: psevda12
+2025-10-26 19:25:21,053 - INFO - 📁 Created new parent group: Prod Openshift Clusters (ID: 137)
+2025-10-26 19:25:21,466 - INFO - 📁 Created new group: psevda12 (ID: 138)
+2025-10-26 19:25:21,876 - INFO - ✅ Created monitor: psevda12 API-LB (ID: 139) -> https://api.psevda12.homeprod.ofprod.local:22623/healthz
+2025-10-26 19:25:22,289 - INFO - ✅ Created monitor: psevda12 API-vIP (ID: 140) -> https://10.11.1.2:22623/healthz
+2025-10-26 19:25:22,699 - INFO - ✅ Created monitor: psevda12 APPS-LB (ID: 141) -> https://console-openshift-console.apps.psevda12.homeprod.ofprod.local:1936/healthz/ready
+2025-10-26 19:25:23,112 - INFO - ✅ Created monitor: psevda12 APPS-vIP (ID: 142) -> https://10.11.1.1:1936/healthz/ready
+2025-10-26 19:25:23,112 - INFO - 📊 Cluster psevda12: 4/4 monitors created successfully
+2025-10-26 19:25:23,112 - INFO - ✅ Cluster psevda12: All monitors created successfully
+2025-10-26 19:25:23,112 - INFO - Progress: 2/2 clusters processed
+2025-10-26 19:25:23,113 - INFO - Disconnected from Uptime Kuma
+2025-10-26 19:25:23,113 - INFO - ============================================================
+2025-10-26 19:25:23,113 - INFO - 📊 FINAL REPORT
+2025-10-26 19:25:23,113 - INFO - ============================================================
+2025-10-26 19:25:23,113 - INFO - Total clusters processed: 2
+2025-10-26 19:25:23,113 - INFO - Successful clusters: 2
+2025-10-26 19:25:23,113 - INFO - Failed clusters: 0
+2025-10-26 19:25:23,113 - INFO - Total monitors created: 8/8
+2025-10-26 19:25:23,113 - INFO - Success rate: 100.0%
+2025-10-26 19:25:23,113 - INFO - 🎉 All monitors created successfully!
