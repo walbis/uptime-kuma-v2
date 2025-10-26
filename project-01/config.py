@@ -24,6 +24,7 @@ MONITOR_DEFAULTS = {
 
 # CSV Dosya Ayarları
 CSV_FILE = "csv/ocp.csv"
+JSON_QUERY_CSV_FILE = "csv/jsonQuery.csv"
 CSV_SEPARATOR = ";"  # CSV ayıracı
 
 # Log Ayarları

@@ -1,0 +1,4 @@
+alarmName;query;jsonQueryExpression;condition;expectedValue
+Node Down;/api/v1/query?query=up{job="node-exporter"};$.data.result.length;>=;3
+High CPU Usage;/api/v1/query?query=avg(100 - (avg by (instance) (rate(node_cpu_seconds_total{mode="idle"}[5m])) * 100));$.data.result[0].value[1];<;80
+Memory Usage High;/api/v1/query?query=avg((1 - (node_memory_MemAvailable_bytes / node_memory_MemTotal_bytes)) * 100);$.data.result[0].value[1];<;85

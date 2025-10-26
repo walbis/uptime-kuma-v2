@@ -22,18 +22,14 @@ def check_monitors():
         
         # Openshift Clusters grubu bul
         openshift_top_id = None
+        alarms_top_id = None
         for monitor in monitors:
             if monitor.get('type') == 'group' and monitor.get('name') == 'Openshift Clusters':
                 openshift_top_id = monitor['id']
-                break
+            elif monitor.get('type') == 'group' and monitor.get('name') == 'Openshift Alarms':
+                alarms_top_id = monitor['id']
         
-        if not openshift_top_id:
-            print("❌ 'Openshift Clusters' group not found")
-            return
-        
-        print(f"📁 Openshift Clusters (ID: {openshift_top_id})")
-        
-        # Hierarchy göster
+        # Hierarchy göster fonksiyonu
         def show_hierarchy(parent_id, level=1):
             indent = "  " * level
             children = [m for m in monitors if m.get('parent') == parent_id]
@@ -43,52 +39,95 @@ def check_monitors():
                 child_id = child.get('id')
                 child_type = child.get('type', 'unknown')
                 
-                if child_type == 'group':
+                if 'GROUP' in str(child_type):
                     print(f"{indent}📁 {name} (ID: {child_id})")
                     show_hierarchy(child_id, level + 1)
                 else:
-                    print(f"{indent}🔗 {name} (ID: {child_id}) - Type: {child_type}")
+                    if 'JSON_QUERY' in str(child_type):
+                        print(f"{indent}🚨 {name} (ID: {child_id}) - Type: {child_type}")
+                    else:
+                        print(f"{indent}🔗 {name} (ID: {child_id}) - Type: {child_type}")
         
-        show_hierarchy(openshift_top_id)
-        
-        # Özet
-        openshift_monitors = []
+        # Monitor toplama fonksiyonu
         def collect_monitors(parent_id):
+            result = []
             children = [m for m in monitors if m.get('parent') == parent_id]
             for child in children:
-                openshift_monitors.append(child)
+                result.append(child)
                 if child.get('type') == 'group':
-                    collect_monitors(child['id'])
+                    result.extend(collect_monitors(child['id']))
+            return result
         
-        collect_monitors(openshift_top_id)
-        
-        groups = [m for m in openshift_monitors if m.get('type') == 'group']
-        regular_monitors = [m for m in openshift_monitors if m.get('type') != 'group']
-        
-        print("\n" + "=" * 60)
-        print("📊 SUMMARY")
-        print("=" * 60)
-        print(f"Total items under Openshift Clusters: {len(openshift_monitors)}")
-        print(f"Groups: {len(groups)}")
-        print(f"Monitors: {len(regular_monitors)}")
-        
-        # Duplicate check
-        monitor_names = {}
-        for monitor in regular_monitors:
-            name = monitor.get('name', '')
-            if name in monitor_names:
-                monitor_names[name].append(monitor['id'])
+        # Duplicate kontrol fonksiyonu
+        def check_duplicates(monitor_list, section_name):
+            monitor_names = {}
+            for monitor in monitor_list:
+                if monitor.get('type') != 'group':  # Sadece monitörleri kontrol et
+                    name = monitor.get('name', '')
+                    if name in monitor_names:
+                        monitor_names[name].append(monitor['id'])
+                    else:
+                        monitor_names[name] = [monitor['id']]
+            
+            duplicates = {name: ids for name, ids in monitor_names.items() if len(ids) > 1}
+            
+            if duplicates:
+                print(f"\n⚠️ DUPLICATE MONITORS FOUND IN {section_name}:")
+                for name, ids in duplicates.items():
+                    print(f"  '{name}': {len(ids)} copies (IDs: {ids})")
+                return len(duplicates)
             else:
-                monitor_names[name] = [monitor['id']]
+                print(f"\n✅ No duplicate monitors found in {section_name}")
+                return 0
         
-        duplicates = {name: ids for name, ids in monitor_names.items() if len(ids) > 1}
-        
-        if duplicates:
-            print("\n⚠️ DUPLICATE MONITORS FOUND:")
-            for name, ids in duplicates.items():
-                print(f"  '{name}': {len(ids)} copies (IDs: {ids})")
+        # Openshift Clusters kontrol et
+        if openshift_top_id:
+            print(f"📁 Openshift Clusters (ID: {openshift_top_id})")
+            show_hierarchy(openshift_top_id)
+            
+            openshift_monitors = collect_monitors(openshift_top_id)
+            groups = [m for m in openshift_monitors if m.get('type') == 'group']
+            regular_monitors = [m for m in openshift_monitors if m.get('type') != 'group']
+            
+            print("\n" + "=" * 60)
+            print("📊 OPENSHIFT CLUSTERS SUMMARY")
+            print("=" * 60)
+            print(f"Total items under Openshift Clusters: {len(openshift_monitors)}")
+            print(f"Groups: {len(groups)}")
+            print(f"Monitors: {len(regular_monitors)}")
+            
+            duplicates_clusters = check_duplicates(openshift_monitors, "OPENSHIFT CLUSTERS")
         else:
-            print("\n✅ No duplicate monitors found")
+            print("❌ 'Openshift Clusters' group not found")
+            duplicates_clusters = 0
+        
+        # Openshift Alarms kontrol et
+        if alarms_top_id:
+            print(f"\n📁 Openshift Alarms (ID: {alarms_top_id})")
+            show_hierarchy(alarms_top_id)
+            
+            alarm_monitors = collect_monitors(alarms_top_id)
+            alarm_groups = [m for m in alarm_monitors if m.get('type') == 'group']
+            alarm_items = [m for m in alarm_monitors if m.get('type') != 'group']
+            
+            print("\n" + "=" * 60)
+            print("📊 OPENSHIFT ALARMS SUMMARY")
+            print("=" * 60)
+            print(f"Total items under Openshift Alarms: {len(alarm_monitors)}")
+            print(f"Groups: {len(alarm_groups)}")
+            print(f"Alarm Monitors: {len(alarm_items)}")
+            
+            duplicates_alarms = check_duplicates(alarm_monitors, "OPENSHIFT ALARMS")
+        else:
+            print("\n❌ 'Openshift Alarms' group not found")
+            duplicates_alarms = 0
+        
+        # Genel özet
+        total_duplicates = duplicates_clusters + duplicates_alarms
+        if total_duplicates == 0:
+            print(f"\n🎉 NO DUPLICATES FOUND IN ENTIRE SYSTEM!")
+        else:
+            print(f"\n⚠️ TOTAL DUPLICATE GROUPS FOUND: {total_duplicates}")
         
         api.disconnect()
         
