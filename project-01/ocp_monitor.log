@@ -1,0 +1,710 @@
+2025-10-25 01:30:35,662 - INFO - 🎯 Starting OpenShift Monitor Creation Process
+2025-10-25 01:30:35,662 - INFO - CSV headers: ['clusterName', 'domain', 'appsVip', 'apiVip', 'tag:env', 'group', 'bastionIp', 'odfMax']
+2025-10-25 01:30:35,662 - INFO - ✅ Successfully read 2 clusters from CSV
+2025-10-25 01:30:35,662 - INFO - Connecting to Uptime Kuma: http://localhost:3001
+2025-10-25 01:30:35,740 - INFO - ✅ Successfully connected to Uptime Kuma
+2025-10-25 01:30:35,740 - INFO - 🔄 Processing cluster 1/2: berkay
+2025-10-25 01:30:35,740 - INFO - 🚀 Creating monitors for cluster: berkay
+2025-10-25 01:30:36,356 - ERROR - ❌ Failed to create group for berkay: 'monitorId'
+2025-10-25 01:30:36,356 - ERROR - ❌ Cannot create monitors for berkay: Group creation failed
+2025-10-25 01:30:36,356 - WARNING - ⚠️ Cluster berkay: Failed monitors: []
+2025-10-25 01:30:36,357 - INFO - Progress: 1/2 clusters processed
+2025-10-25 01:30:36,357 - INFO - 🔄 Processing cluster 2/2: sevda
+2025-10-25 01:30:36,357 - INFO - 🚀 Creating monitors for cluster: sevda
+2025-10-25 01:30:36,974 - ERROR - ❌ Failed to create group for sevda: 'monitorId'
+2025-10-25 01:30:36,974 - ERROR - ❌ Cannot create monitors for sevda: Group creation failed
+2025-10-25 01:30:36,976 - WARNING - ⚠️ Cluster sevda: Failed monitors: []
+2025-10-25 01:30:36,976 - INFO - Progress: 2/2 clusters processed
+2025-10-25 01:30:36,977 - INFO - Disconnected from Uptime Kuma
+2025-10-25 01:30:36,977 - INFO - ============================================================
+2025-10-25 01:30:36,977 - INFO - 📊 FINAL REPORT
+2025-10-25 01:30:36,977 - INFO - ============================================================
+2025-10-25 01:30:36,977 - INFO - Total clusters processed: 2
+2025-10-25 01:30:36,977 - INFO - Successful clusters: 0
+2025-10-25 01:30:36,977 - INFO - Failed clusters: 2
+2025-10-25 01:30:36,977 - INFO - Total monitors created: 0/8
+2025-10-25 01:30:36,977 - INFO - Success rate: 0.0%
+2025-10-25 01:30:36,977 - WARNING - ⚠️ Some monitors failed to create. Check logs for details.
+2025-10-25 01:31:19,244 - INFO - 🎯 Starting OpenShift Monitor Creation Process
+2025-10-25 01:31:19,244 - INFO - CSV headers: ['clusterName', 'domain', 'appsVip', 'apiVip', 'tag:env', 'group', 'bastionIp', 'odfMax']
+2025-10-25 01:31:19,244 - DEBUG - Parsed cluster: berkay
+2025-10-25 01:31:19,244 - DEBUG - Parsed cluster: sevda
+2025-10-25 01:31:19,244 - INFO - ✅ Successfully read 2 clusters from CSV
+2025-10-25 01:31:19,244 - INFO - Connecting to Uptime Kuma: http://localhost:3001
+2025-10-25 01:31:19,245 - DEBUG - Starting new HTTP connection (1): localhost:3001
+2025-10-25 01:31:19,246 - DEBUG - http://localhost:3001 "GET /socket.io/?transport=polling&EIO=4&t=1761345079.2447674 HTTP/1.1" 200 118
+2025-10-25 01:31:19,361 - INFO - ✅ Successfully connected to Uptime Kuma
+2025-10-25 01:31:19,362 - INFO - 🔄 Processing cluster 1/2: berkay
+2025-10-25 01:31:19,362 - INFO - 🚀 Creating monitors for cluster: berkay
+2025-10-25 01:31:19,562 - INFO - 📁 Found existing group: berkay (ID: 4)
+2025-10-25 01:31:19,562 - ERROR - ❌ Failed to create monitor berkay API-LB: UptimeKumaApi._build_monitor_data() got an unexpected keyword argument 'cacheBust'
+2025-10-25 01:31:19,562 - ERROR - ❌ Failed to create monitor berkay API-vIP: UptimeKumaApi._build_monitor_data() got an unexpected keyword argument 'cacheBust'
+2025-10-25 01:31:19,562 - ERROR - ❌ Failed to create monitor berkay APPS-LB: UptimeKumaApi._build_monitor_data() got an unexpected keyword argument 'cacheBust'
+2025-10-25 01:31:19,562 - ERROR - ❌ Failed to create monitor berkay APPS-vIP: UptimeKumaApi._build_monitor_data() got an unexpected keyword argument 'cacheBust'
+2025-10-25 01:31:19,562 - INFO - 📊 Cluster berkay: 0/4 monitors created successfully
+2025-10-25 01:31:19,562 - WARNING - ⚠️ Cluster berkay: Failed monitors: ['API-LB', 'API-vIP', 'APPS-LB', 'APPS-vIP']
+2025-10-25 01:31:19,562 - INFO - Progress: 1/2 clusters processed
+2025-10-25 01:31:19,562 - INFO - 🔄 Processing cluster 2/2: sevda
+2025-10-25 01:31:19,562 - INFO - 🚀 Creating monitors for cluster: sevda
+2025-10-25 01:31:19,763 - INFO - 📁 Found existing group: sevda (ID: 5)
+2025-10-25 01:31:19,763 - ERROR - ❌ Failed to create monitor sevda API-LB: UptimeKumaApi._build_monitor_data() got an unexpected keyword argument 'cacheBust'
+2025-10-25 01:31:19,763 - ERROR - ❌ Failed to create monitor sevda API-vIP: UptimeKumaApi._build_monitor_data() got an unexpected keyword argument 'cacheBust'
+2025-10-25 01:31:19,763 - ERROR - ❌ Failed to create monitor sevda APPS-LB: UptimeKumaApi._build_monitor_data() got an unexpected keyword argument 'cacheBust'
+2025-10-25 01:31:19,763 - ERROR - ❌ Failed to create monitor sevda APPS-vIP: UptimeKumaApi._build_monitor_data() got an unexpected keyword argument 'cacheBust'
+2025-10-25 01:31:19,763 - INFO - 📊 Cluster sevda: 0/4 monitors created successfully
+2025-10-25 01:31:19,763 - WARNING - ⚠️ Cluster sevda: Failed monitors: ['API-LB', 'API-vIP', 'APPS-LB', 'APPS-vIP']
+2025-10-25 01:31:19,763 - INFO - Progress: 2/2 clusters processed
+2025-10-25 01:31:19,764 - INFO - Disconnected from Uptime Kuma
+2025-10-25 01:31:19,764 - INFO - ============================================================
+2025-10-25 01:31:19,764 - INFO - 📊 FINAL REPORT
+2025-10-25 01:31:19,764 - INFO - ============================================================
+2025-10-25 01:31:19,764 - INFO - Total clusters processed: 2
+2025-10-25 01:31:19,764 - INFO - Successful clusters: 0
+2025-10-25 01:31:19,764 - INFO - Failed clusters: 2
+2025-10-25 01:31:19,764 - INFO - Total monitors created: 0/8
+2025-10-25 01:31:19,764 - INFO - Success rate: 0.0%
+2025-10-25 01:31:19,764 - WARNING - ⚠️ Some monitors failed to create. Check logs for details.
+2025-10-25 01:31:29,802 - INFO - 🎯 Starting OpenShift Monitor Creation Process
+2025-10-25 01:31:29,802 - INFO - CSV headers: ['clusterName', 'domain', 'appsVip', 'apiVip', 'tag:env', 'group', 'bastionIp', 'odfMax']
+2025-10-25 01:31:29,802 - DEBUG - Parsed cluster: berkay
+2025-10-25 01:31:29,802 - DEBUG - Parsed cluster: sevda
+2025-10-25 01:31:29,802 - INFO - ✅ Successfully read 2 clusters from CSV
+2025-10-25 01:31:29,802 - INFO - Connecting to Uptime Kuma: http://localhost:3001
+2025-10-25 01:31:29,802 - DEBUG - Starting new HTTP connection (1): localhost:3001
+2025-10-25 01:31:29,804 - DEBUG - http://localhost:3001 "GET /socket.io/?transport=polling&EIO=4&t=1761345089.8023393 HTTP/1.1" 200 118
+2025-10-25 01:31:29,886 - INFO - ✅ Successfully connected to Uptime Kuma
+2025-10-25 01:31:29,886 - INFO - 🔄 Processing cluster 1/2: berkay
+2025-10-25 01:31:29,886 - INFO - 🚀 Creating monitors for cluster: berkay
+2025-10-25 01:31:30,086 - INFO - 📁 Found existing group: berkay (ID: 4)
+2025-10-25 01:31:30,087 - ERROR - ❌ Failed to create monitor berkay API-LB: UptimeKumaApi._build_monitor_data() got an unexpected keyword argument 'ipFamily'
+2025-10-25 01:31:30,087 - ERROR - ❌ Failed to create monitor berkay API-vIP: UptimeKumaApi._build_monitor_data() got an unexpected keyword argument 'ipFamily'
+2025-10-25 01:31:30,087 - ERROR - ❌ Failed to create monitor berkay APPS-LB: UptimeKumaApi._build_monitor_data() got an unexpected keyword argument 'ipFamily'
+2025-10-25 01:31:30,087 - ERROR - ❌ Failed to create monitor berkay APPS-vIP: UptimeKumaApi._build_monitor_data() got an unexpected keyword argument 'ipFamily'
+2025-10-25 01:31:30,087 - INFO - 📊 Cluster berkay: 0/4 monitors created successfully
+2025-10-25 01:31:30,087 - WARNING - ⚠️ Cluster berkay: Failed monitors: ['API-LB', 'API-vIP', 'APPS-LB', 'APPS-vIP']
+2025-10-25 01:31:30,087 - INFO - Progress: 1/2 clusters processed
+2025-10-25 01:31:30,087 - INFO - 🔄 Processing cluster 2/2: sevda
+2025-10-25 01:31:30,087 - INFO - 🚀 Creating monitors for cluster: sevda
+2025-10-25 01:31:30,287 - INFO - 📁 Found existing group: sevda (ID: 5)
+2025-10-25 01:31:30,287 - ERROR - ❌ Failed to create monitor sevda API-LB: UptimeKumaApi._build_monitor_data() got an unexpected keyword argument 'ipFamily'
+2025-10-25 01:31:30,287 - ERROR - ❌ Failed to create monitor sevda API-vIP: UptimeKumaApi._build_monitor_data() got an unexpected keyword argument 'ipFamily'
+2025-10-25 01:31:30,287 - ERROR - ❌ Failed to create monitor sevda APPS-LB: UptimeKumaApi._build_monitor_data() got an unexpected keyword argument 'ipFamily'
+2025-10-25 01:31:30,287 - ERROR - ❌ Failed to create monitor sevda APPS-vIP: UptimeKumaApi._build_monitor_data() got an unexpected keyword argument 'ipFamily'
+2025-10-25 01:31:30,287 - INFO - 📊 Cluster sevda: 0/4 monitors created successfully
+2025-10-25 01:31:30,287 - WARNING - ⚠️ Cluster sevda: Failed monitors: ['API-LB', 'API-vIP', 'APPS-LB', 'APPS-vIP']
+2025-10-25 01:31:30,287 - INFO - Progress: 2/2 clusters processed
+2025-10-25 01:31:30,288 - INFO - Disconnected from Uptime Kuma
+2025-10-25 01:31:30,288 - INFO - ============================================================
+2025-10-25 01:31:30,288 - INFO - 📊 FINAL REPORT
+2025-10-25 01:31:30,288 - INFO - ============================================================
+2025-10-25 01:31:30,288 - INFO - Total clusters processed: 2
+2025-10-25 01:31:30,288 - INFO - Successful clusters: 0
+2025-10-25 01:31:30,288 - INFO - Failed clusters: 2
+2025-10-25 01:31:30,288 - INFO - Total monitors created: 0/8
+2025-10-25 01:31:30,288 - INFO - Success rate: 0.0%
+2025-10-25 01:31:30,288 - WARNING - ⚠️ Some monitors failed to create. Check logs for details.
+2025-10-25 01:31:38,941 - INFO - 🎯 Starting OpenShift Monitor Creation Process
+2025-10-25 01:31:38,941 - INFO - CSV headers: ['clusterName', 'domain', 'appsVip', 'apiVip', 'tag:env', 'group', 'bastionIp', 'odfMax']
+2025-10-25 01:31:38,941 - DEBUG - Parsed cluster: berkay
+2025-10-25 01:31:38,941 - DEBUG - Parsed cluster: sevda
+2025-10-25 01:31:38,941 - INFO - ✅ Successfully read 2 clusters from CSV
+2025-10-25 01:31:38,941 - INFO - Connecting to Uptime Kuma: http://localhost:3001
+2025-10-25 01:31:38,942 - DEBUG - Starting new HTTP connection (1): localhost:3001
+2025-10-25 01:31:38,943 - DEBUG - http://localhost:3001 "GET /socket.io/?transport=polling&EIO=4&t=1761345098.9415276 HTTP/1.1" 200 118
+2025-10-25 01:31:39,026 - INFO - ✅ Successfully connected to Uptime Kuma
+2025-10-25 01:31:39,026 - INFO - 🔄 Processing cluster 1/2: berkay
+2025-10-25 01:31:39,026 - INFO - 🚀 Creating monitors for cluster: berkay
+2025-10-25 01:31:39,226 - INFO - 📁 Found existing group: berkay (ID: 4)
+2025-10-25 01:31:39,651 - DEBUG - Monitor creation result: {'msg': 'successAdded', 'msgi18n': True, 'monitorID': 6}
+2025-10-25 01:31:39,651 - ERROR - ❌ Monitor creation returned unexpected format: {'msg': 'successAdded', 'msgi18n': True, 'monitorID': 6}
+2025-10-25 01:31:40,065 - DEBUG - Monitor creation result: {'msg': 'successAdded', 'msgi18n': True, 'monitorID': 7}
+2025-10-25 01:31:40,065 - ERROR - ❌ Monitor creation returned unexpected format: {'msg': 'successAdded', 'msgi18n': True, 'monitorID': 7}
+2025-10-25 01:31:40,482 - DEBUG - Monitor creation result: {'msg': 'successAdded', 'msgi18n': True, 'monitorID': 8}
+2025-10-25 01:31:40,482 - ERROR - ❌ Monitor creation returned unexpected format: {'msg': 'successAdded', 'msgi18n': True, 'monitorID': 8}
+2025-10-25 01:31:40,896 - DEBUG - Monitor creation result: {'msg': 'successAdded', 'msgi18n': True, 'monitorID': 9}
+2025-10-25 01:31:40,896 - ERROR - ❌ Monitor creation returned unexpected format: {'msg': 'successAdded', 'msgi18n': True, 'monitorID': 9}
+2025-10-25 01:31:40,896 - INFO - 📊 Cluster berkay: 0/4 monitors created successfully
+2025-10-25 01:31:40,896 - WARNING - ⚠️ Cluster berkay: Failed monitors: ['API-LB', 'API-vIP', 'APPS-LB', 'APPS-vIP']
+2025-10-25 01:31:40,896 - INFO - Progress: 1/2 clusters processed
+2025-10-25 01:31:40,896 - INFO - 🔄 Processing cluster 2/2: sevda
+2025-10-25 01:31:40,896 - INFO - 🚀 Creating monitors for cluster: sevda
+2025-10-25 01:31:41,096 - INFO - 📁 Found existing group: sevda (ID: 5)
+2025-10-25 01:31:41,509 - DEBUG - Monitor creation result: {'msg': 'successAdded', 'msgi18n': True, 'monitorID': 10}
+2025-10-25 01:31:41,509 - ERROR - ❌ Monitor creation returned unexpected format: {'msg': 'successAdded', 'msgi18n': True, 'monitorID': 10}
+2025-10-25 01:31:41,927 - DEBUG - Monitor creation result: {'msg': 'successAdded', 'msgi18n': True, 'monitorID': 11}
+2025-10-25 01:31:41,927 - ERROR - ❌ Monitor creation returned unexpected format: {'msg': 'successAdded', 'msgi18n': True, 'monitorID': 11}
+2025-10-25 01:31:42,337 - DEBUG - Monitor creation result: {'msg': 'successAdded', 'msgi18n': True, 'monitorID': 12}
+2025-10-25 01:31:42,337 - ERROR - ❌ Monitor creation returned unexpected format: {'msg': 'successAdded', 'msgi18n': True, 'monitorID': 12}
+2025-10-25 01:31:42,751 - DEBUG - Monitor creation result: {'msg': 'successAdded', 'msgi18n': True, 'monitorID': 13}
+2025-10-25 01:31:42,751 - ERROR - ❌ Monitor creation returned unexpected format: {'msg': 'successAdded', 'msgi18n': True, 'monitorID': 13}
+2025-10-25 01:31:42,751 - INFO - 📊 Cluster sevda: 0/4 monitors created successfully
+2025-10-25 01:31:42,751 - WARNING - ⚠️ Cluster sevda: Failed monitors: ['API-LB', 'API-vIP', 'APPS-LB', 'APPS-vIP']
+2025-10-25 01:31:42,751 - INFO - Progress: 2/2 clusters processed
+2025-10-25 01:31:42,751 - INFO - Disconnected from Uptime Kuma
+2025-10-25 01:31:42,751 - INFO - ============================================================
+2025-10-25 01:31:42,751 - INFO - 📊 FINAL REPORT
+2025-10-25 01:31:42,751 - INFO - ============================================================
+2025-10-25 01:31:42,751 - INFO - Total clusters processed: 2
+2025-10-25 01:31:42,751 - INFO - Successful clusters: 0
+2025-10-25 01:31:42,751 - INFO - Failed clusters: 2
+2025-10-25 01:31:42,751 - INFO - Total monitors created: 0/8
+2025-10-25 01:31:42,751 - INFO - Success rate: 0.0%
+2025-10-25 01:31:42,751 - WARNING - ⚠️ Some monitors failed to create. Check logs for details.
+2025-10-25 01:31:56,902 - INFO - 🎯 Starting OpenShift Monitor Creation Process
+2025-10-25 01:31:56,902 - INFO - CSV headers: ['clusterName', 'domain', 'appsVip', 'apiVip', 'tag:env', 'group', 'bastionIp', 'odfMax']
+2025-10-25 01:31:56,902 - DEBUG - Parsed cluster: berkay
+2025-10-25 01:31:56,902 - DEBUG - Parsed cluster: sevda
+2025-10-25 01:31:56,902 - INFO - ✅ Successfully read 2 clusters from CSV
+2025-10-25 01:31:56,902 - INFO - Connecting to Uptime Kuma: http://localhost:3001
+2025-10-25 01:31:56,902 - DEBUG - Starting new HTTP connection (1): localhost:3001
+2025-10-25 01:31:56,904 - DEBUG - http://localhost:3001 "GET /socket.io/?transport=polling&EIO=4&t=1761345116.9022772 HTTP/1.1" 200 118
+2025-10-25 01:32:06,906 - ERROR - ❌ Failed to connect to Uptime Kuma: 
+2025-10-25 01:32:21,924 - INFO - 🎯 Starting OpenShift Monitor Creation Process
+2025-10-25 01:32:21,924 - INFO - CSV headers: ['clusterName', 'domain', 'appsVip', 'apiVip', 'tag:env', 'group', 'bastionIp', 'odfMax']
+2025-10-25 01:32:21,924 - INFO - ✅ Successfully read 2 clusters from CSV
+2025-10-25 01:32:21,924 - INFO - Connecting to Uptime Kuma: http://localhost:3001
+2025-10-25 01:32:22,043 - INFO - ✅ Successfully connected to Uptime Kuma
+2025-10-25 01:32:22,043 - INFO - 🔄 Processing cluster 1/2: berkay
+2025-10-25 01:32:22,043 - INFO - 🚀 Creating monitors for cluster: berkay
+2025-10-25 01:32:22,244 - INFO - 📁 Found existing group: berkay (ID: 4)
+2025-10-25 01:32:22,655 - INFO - ✅ Created monitor: berkay API-LB (ID: 14) -> https://api.berkay.hometest.office.local:22623/healthz
+2025-10-25 01:32:23,080 - INFO - ✅ Created monitor: berkay API-vIP (ID: 15) -> https://api.10.10.1.11.hometest.office.local:22623/healthz
+2025-10-25 01:32:23,505 - INFO - ✅ Created monitor: berkay APPS-LB (ID: 16) -> https://console-openshift-console.apps.berkay.hometest.office.local:1936/healthz/ready
+2025-10-25 01:32:23,915 - INFO - ✅ Created monitor: berkay APPS-vIP (ID: 17) -> https://10.10.1.10.hometest.office.local:1936/healthz/ready
+2025-10-25 01:32:23,915 - INFO - 📊 Cluster berkay: 4/4 monitors created successfully
+2025-10-25 01:32:23,915 - INFO - ✅ Cluster berkay: All monitors created successfully
+2025-10-25 01:32:23,915 - INFO - Progress: 1/2 clusters processed
+2025-10-25 01:32:23,915 - INFO - 🔄 Processing cluster 2/2: sevda
+2025-10-25 01:32:23,915 - INFO - 🚀 Creating monitors for cluster: sevda
+2025-10-25 01:32:24,116 - INFO - 📁 Found existing group: sevda (ID: 5)
+2025-10-25 01:32:24,538 - INFO - ✅ Created monitor: sevda API-LB (ID: 18) -> https://api.sevda.homeprod.ofprod.local:22623/healthz
+2025-10-25 01:32:24,948 - INFO - ✅ Created monitor: sevda API-vIP (ID: 19) -> https://api.10.11.1.2.homeprod.ofprod.local:22623/healthz
+2025-10-25 01:32:25,370 - INFO - ✅ Created monitor: sevda APPS-LB (ID: 20) -> https://console-openshift-console.apps.sevda.homeprod.ofprod.local:1936/healthz/ready
+2025-10-25 01:32:25,782 - INFO - ✅ Created monitor: sevda APPS-vIP (ID: 21) -> https://10.11.1.1.homeprod.ofprod.local:1936/healthz/ready
+2025-10-25 01:32:25,782 - INFO - 📊 Cluster sevda: 4/4 monitors created successfully
+2025-10-25 01:32:25,782 - INFO - ✅ Cluster sevda: All monitors created successfully
+2025-10-25 01:32:25,782 - INFO - Progress: 2/2 clusters processed
+2025-10-25 01:32:25,783 - INFO - Disconnected from Uptime Kuma
+2025-10-25 01:32:25,783 - INFO - ============================================================
+2025-10-25 01:32:25,783 - INFO - 📊 FINAL REPORT
+2025-10-25 01:32:25,783 - INFO - ============================================================
+2025-10-25 01:32:25,783 - INFO - Total clusters processed: 2
+2025-10-25 01:32:25,783 - INFO - Successful clusters: 2
+2025-10-25 01:32:25,783 - INFO - Failed clusters: 0
+2025-10-25 01:32:25,783 - INFO - Total monitors created: 8/8
+2025-10-25 01:32:25,783 - INFO - Success rate: 100.0%
+2025-10-25 01:32:25,783 - INFO - 🎉 All monitors created successfully!
+2025-10-25 01:37:34,300 - INFO - 🎯 Starting OpenShift Monitor Creation Process
+2025-10-25 01:37:34,300 - INFO - CSV headers: ['clusterName', 'domain', 'appsVip', 'apiVip', 'tag:env', 'group', 'bastionIp', 'odfMax']
+2025-10-25 01:37:34,300 - INFO - ✅ Successfully read 2 clusters from CSV
+2025-10-25 01:37:34,300 - INFO - Connecting to Uptime Kuma: http://localhost:3001
+2025-10-25 01:37:44,304 - ERROR - ❌ Failed to connect to Uptime Kuma: 
+2025-10-25 01:37:51,729 - INFO - 🎯 Starting OpenShift Monitor Creation Process
+2025-10-25 01:37:51,729 - INFO - CSV headers: ['clusterName', 'domain', 'appsVip', 'apiVip', 'tag:env', 'group', 'bastionIp', 'odfMax']
+2025-10-25 01:37:51,729 - INFO - ✅ Successfully read 2 clusters from CSV
+2025-10-25 01:37:51,729 - INFO - Connecting to Uptime Kuma: http://localhost:3001
+2025-10-25 01:37:51,794 - INFO - ✅ Successfully connected to Uptime Kuma
+2025-10-25 01:37:51,794 - INFO - 🔄 Processing cluster 1/2: berkay
+2025-10-25 01:37:51,794 - INFO - 🚀 Creating monitors for cluster: berkay
+2025-10-25 01:37:52,405 - ERROR - ❌ Group creation returned unexpected format: {'msg': 'successAdded', 'msgi18n': True, 'monitorID': 22}
+2025-10-25 01:37:52,405 - ERROR - ❌ Cannot create monitors for berkay: Group creation failed
+2025-10-25 01:37:52,405 - WARNING - ⚠️ Cluster berkay: Failed monitors: []
+2025-10-25 01:37:52,405 - INFO - Progress: 1/2 clusters processed
+2025-10-25 01:37:52,405 - INFO - 🔄 Processing cluster 2/2: sevda
+2025-10-25 01:37:52,405 - INFO - 🚀 Creating monitors for cluster: sevda
+2025-10-25 01:37:53,017 - ERROR - ❌ Group creation returned unexpected format: {'msg': 'successAdded', 'msgi18n': True, 'monitorID': 23}
+2025-10-25 01:37:53,017 - ERROR - ❌ Cannot create monitors for sevda: Group creation failed
+2025-10-25 01:37:53,018 - WARNING - ⚠️ Cluster sevda: Failed monitors: []
+2025-10-25 01:37:53,018 - INFO - Progress: 2/2 clusters processed
+2025-10-25 01:37:53,018 - INFO - Disconnected from Uptime Kuma
+2025-10-25 01:37:53,018 - INFO - ============================================================
+2025-10-25 01:37:53,018 - INFO - 📊 FINAL REPORT
+2025-10-25 01:37:53,018 - INFO - ============================================================
+2025-10-25 01:37:53,018 - INFO - Total clusters processed: 2
+2025-10-25 01:37:53,018 - INFO - Successful clusters: 0
+2025-10-25 01:37:53,018 - INFO - Failed clusters: 2
+2025-10-25 01:37:53,018 - INFO - Total monitors created: 0/8
+2025-10-25 01:37:53,018 - INFO - Success rate: 0.0%
+2025-10-25 01:37:53,018 - WARNING - ⚠️ Some monitors failed to create. Check logs for details.
+2025-10-25 01:38:04,894 - INFO - 🎯 Starting OpenShift Monitor Creation Process
+2025-10-25 01:38:04,894 - INFO - CSV headers: ['clusterName', 'domain', 'appsVip', 'apiVip', 'tag:env', 'group', 'bastionIp', 'odfMax']
+2025-10-25 01:38:04,895 - INFO - ✅ Successfully read 2 clusters from CSV
+2025-10-25 01:38:04,895 - INFO - Connecting to Uptime Kuma: http://localhost:3001
+2025-10-25 01:38:04,963 - INFO - ✅ Successfully connected to Uptime Kuma
+2025-10-25 01:38:04,963 - INFO - 🔄 Processing cluster 1/2: berkay
+2025-10-25 01:38:04,963 - INFO - 🚀 Creating monitors for cluster: berkay
+2025-10-25 01:38:05,163 - INFO - 📁 Found existing group: berkay (ID: 22)
+2025-10-25 01:38:05,574 - INFO - ✅ Created monitor: berkay API-LB (ID: 24) -> https://api.berkay.hometest.office.local:22623/healthz
+2025-10-25 01:38:05,992 - INFO - ✅ Created monitor: berkay API-vIP (ID: 25) -> https://10.10.1.11:22623/healthz
+2025-10-25 01:38:06,406 - INFO - ✅ Created monitor: berkay APPS-LB (ID: 26) -> https://console-openshift-console.apps.berkay.hometest.office.local:1936/healthz/ready
+2025-10-25 01:38:06,815 - INFO - ✅ Created monitor: berkay APPS-vIP (ID: 27) -> https://10.10.1.10:1936/healthz/ready
+2025-10-25 01:38:06,816 - INFO - 📊 Cluster berkay: 4/4 monitors created successfully
+2025-10-25 01:38:06,816 - INFO - ✅ Cluster berkay: All monitors created successfully
+2025-10-25 01:38:06,816 - INFO - Progress: 1/2 clusters processed
+2025-10-25 01:38:06,816 - INFO - 🔄 Processing cluster 2/2: sevda
+2025-10-25 01:38:06,816 - INFO - 🚀 Creating monitors for cluster: sevda
+2025-10-25 01:38:07,016 - INFO - 📁 Found existing group: sevda (ID: 23)
+2025-10-25 01:38:07,443 - INFO - ✅ Created monitor: sevda API-LB (ID: 28) -> https://api.sevda.homeprod.ofprod.local:22623/healthz
+2025-10-25 01:38:07,853 - INFO - ✅ Created monitor: sevda API-vIP (ID: 29) -> https://10.11.1.2:22623/healthz
+2025-10-25 01:38:08,263 - INFO - ✅ Created monitor: sevda APPS-LB (ID: 30) -> https://console-openshift-console.apps.sevda.homeprod.ofprod.local:1936/healthz/ready
+2025-10-25 01:38:08,674 - INFO - ✅ Created monitor: sevda APPS-vIP (ID: 31) -> https://10.11.1.1:1936/healthz/ready
+2025-10-25 01:38:08,675 - INFO - 📊 Cluster sevda: 4/4 monitors created successfully
+2025-10-25 01:38:08,675 - INFO - ✅ Cluster sevda: All monitors created successfully
+2025-10-25 01:38:08,675 - INFO - Progress: 2/2 clusters processed
+2025-10-25 01:38:08,675 - INFO - Disconnected from Uptime Kuma
+2025-10-25 01:38:08,675 - INFO - ============================================================
+2025-10-25 01:38:08,675 - INFO - 📊 FINAL REPORT
+2025-10-25 01:38:08,675 - INFO - ============================================================
+2025-10-25 01:38:08,675 - INFO - Total clusters processed: 2
+2025-10-25 01:38:08,675 - INFO - Successful clusters: 2
+2025-10-25 01:38:08,675 - INFO - Failed clusters: 0
+2025-10-25 01:38:08,675 - INFO - Total monitors created: 8/8
+2025-10-25 01:38:08,675 - INFO - Success rate: 100.0%
+2025-10-25 01:38:08,675 - INFO - 🎉 All monitors created successfully!
+2025-10-25 01:43:22,047 - INFO - 🎯 Starting OpenShift Monitor Creation Process
+2025-10-25 01:43:22,047 - INFO - CSV headers: ['clusterName', 'domain', 'appsVip', 'apiVip', 'tag:env', 'group', 'bastionIp', 'odfMax']
+2025-10-25 01:43:22,047 - INFO - ✅ Successfully read 2 clusters from CSV
+2025-10-25 01:43:22,047 - INFO - Connecting to Uptime Kuma: http://localhost:3001
+2025-10-25 01:43:22,119 - INFO - ✅ Successfully connected to Uptime Kuma
+2025-10-25 01:43:22,119 - INFO - 🔄 Processing cluster 1/2: berkay
+2025-10-25 01:43:22,119 - INFO - 🚀 Creating monitors for cluster: berkay
+2025-10-25 01:43:22,728 - INFO - 📁 Created new parent group: test Openshift Clusters (ID: 32)
+2025-10-25 01:43:23,358 - INFO - 📁 Created new group: berkay (ID: 33)
+2025-10-25 01:43:23,784 - INFO - ✅ Created monitor: berkay API-LB (ID: 34) -> https://api.berkay.hometest.office.local:22623/healthz
+2025-10-25 01:43:24,198 - INFO - ✅ Created monitor: berkay API-vIP (ID: 35) -> https://10.10.1.11:22623/healthz
+2025-10-25 01:43:24,623 - INFO - ✅ Created monitor: berkay APPS-LB (ID: 36) -> https://console-openshift-console.apps.berkay.hometest.office.local:1936/healthz/ready
+2025-10-25 01:43:25,033 - INFO - ✅ Created monitor: berkay APPS-vIP (ID: 37) -> https://10.10.1.10:1936/healthz/ready
+2025-10-25 01:43:25,033 - INFO - 📊 Cluster berkay: 4/4 monitors created successfully
+2025-10-25 01:43:25,033 - INFO - ✅ Cluster berkay: All monitors created successfully
+2025-10-25 01:43:25,033 - INFO - Progress: 1/2 clusters processed
+2025-10-25 01:43:25,033 - INFO - 🔄 Processing cluster 2/2: sevda
+2025-10-25 01:43:25,033 - INFO - 🚀 Creating monitors for cluster: sevda
+2025-10-25 01:43:25,648 - INFO - 📁 Created new parent group: prod Openshift Clusters (ID: 38)
+2025-10-25 01:43:26,268 - INFO - 📁 Created new group: sevda (ID: 39)
+2025-10-25 01:43:26,680 - INFO - ✅ Created monitor: sevda API-LB (ID: 40) -> https://api.sevda.homeprod.ofprod.local:22623/healthz
+2025-10-25 01:43:27,093 - INFO - ✅ Created monitor: sevda API-vIP (ID: 41) -> https://10.11.1.2:22623/healthz
+2025-10-25 01:43:27,518 - INFO - ✅ Created monitor: sevda APPS-LB (ID: 42) -> https://console-openshift-console.apps.sevda.homeprod.ofprod.local:1936/healthz/ready
+2025-10-25 01:43:27,930 - INFO - ✅ Created monitor: sevda APPS-vIP (ID: 43) -> https://10.11.1.1:1936/healthz/ready
+2025-10-25 01:43:27,930 - INFO - 📊 Cluster sevda: 4/4 monitors created successfully
+2025-10-25 01:43:27,930 - INFO - ✅ Cluster sevda: All monitors created successfully
+2025-10-25 01:43:27,930 - INFO - Progress: 2/2 clusters processed
+2025-10-25 01:43:27,930 - INFO - Disconnected from Uptime Kuma
+2025-10-25 01:43:27,930 - INFO - ============================================================
+2025-10-25 01:43:27,930 - INFO - 📊 FINAL REPORT
+2025-10-25 01:43:27,930 - INFO - ============================================================
+2025-10-25 01:43:27,930 - INFO - Total clusters processed: 2
+2025-10-25 01:43:27,930 - INFO - Successful clusters: 2
+2025-10-25 01:43:27,930 - INFO - Failed clusters: 0
+2025-10-25 01:43:27,930 - INFO - Total monitors created: 8/8
+2025-10-25 01:43:27,930 - INFO - Success rate: 100.0%
+2025-10-25 01:43:27,930 - INFO - 🎉 All monitors created successfully!
+2025-10-25 01:47:52,145 - INFO - 🎯 Starting OpenShift Monitor Creation Process
+2025-10-25 01:47:52,145 - INFO - CSV headers: ['clusterName', 'domain', 'appsVip', 'apiVip', 'tag:env', 'group', 'bastionIp', 'odfMax']
+2025-10-25 01:47:52,145 - INFO - ✅ Successfully read 2 clusters from CSV
+2025-10-25 01:47:52,145 - INFO - Connecting to Uptime Kuma: http://localhost:3001
+2025-10-25 01:48:02,149 - ERROR - ❌ Failed to connect to Uptime Kuma: 
+2025-10-25 01:48:10,591 - INFO - 🎯 Starting OpenShift Monitor Creation Process
+2025-10-25 01:48:10,591 - INFO - CSV headers: ['clusterName', 'domain', 'appsVip', 'apiVip', 'tag:env', 'group', 'bastionIp', 'odfMax']
+2025-10-25 01:48:10,591 - INFO - ✅ Successfully read 2 clusters from CSV
+2025-10-25 01:48:10,591 - INFO - Connecting to Uptime Kuma: http://localhost:3001
+2025-10-25 01:48:10,654 - INFO - ✅ Successfully connected to Uptime Kuma
+2025-10-25 01:48:10,654 - INFO - 🔄 Processing cluster 1/2: berkay
+2025-10-25 01:48:10,654 - INFO - 🚀 Creating monitors for cluster: berkay
+2025-10-25 01:48:11,281 - INFO - 📁 Created new top-level group: Openshift Clusters (ID: 44)
+2025-10-25 01:48:11,907 - INFO - 📁 Created new parent group: test Openshift Clusters (ID: 45)
+2025-10-25 01:48:12,534 - INFO - 📁 Created new group: berkay (ID: 46)
+2025-10-25 01:48:12,961 - INFO - ✅ Created monitor: berkay API-LB (ID: 47) -> https://api.berkay.hometest.office.local:22623/healthz
+2025-10-25 01:48:13,387 - INFO - ✅ Created monitor: berkay API-vIP (ID: 48) -> https://10.10.1.11:22623/healthz
+2025-10-25 01:48:13,799 - INFO - ✅ Created monitor: berkay APPS-LB (ID: 49) -> https://console-openshift-console.apps.berkay.hometest.office.local:1936/healthz/ready
+2025-10-25 01:48:14,225 - INFO - ✅ Created monitor: berkay APPS-vIP (ID: 50) -> https://10.10.1.10:1936/healthz/ready
+2025-10-25 01:48:14,225 - INFO - 📊 Cluster berkay: 4/4 monitors created successfully
+2025-10-25 01:48:14,225 - INFO - ✅ Cluster berkay: All monitors created successfully
+2025-10-25 01:48:14,225 - INFO - Progress: 1/2 clusters processed
+2025-10-25 01:48:14,225 - INFO - 🔄 Processing cluster 2/2: sevda
+2025-10-25 01:48:14,225 - INFO - 🚀 Creating monitors for cluster: sevda
+2025-10-25 01:48:14,835 - INFO - 📁 Created new parent group: prod Openshift Clusters (ID: 51)
+2025-10-25 01:48:15,459 - INFO - 📁 Created new group: sevda (ID: 52)
+2025-10-25 01:48:15,872 - INFO - ✅ Created monitor: sevda API-LB (ID: 53) -> https://api.sevda.homeprod.ofprod.local:22623/healthz
+2025-10-25 01:48:16,299 - INFO - ✅ Created monitor: sevda API-vIP (ID: 54) -> https://10.11.1.2:22623/healthz
+2025-10-25 01:48:16,715 - INFO - ✅ Created monitor: sevda APPS-LB (ID: 55) -> https://console-openshift-console.apps.sevda.homeprod.ofprod.local:1936/healthz/ready
+2025-10-25 01:48:17,128 - INFO - ✅ Created monitor: sevda APPS-vIP (ID: 56) -> https://10.11.1.1:1936/healthz/ready
+2025-10-25 01:48:17,129 - INFO - 📊 Cluster sevda: 4/4 monitors created successfully
+2025-10-25 01:48:17,129 - INFO - ✅ Cluster sevda: All monitors created successfully
+2025-10-25 01:48:17,129 - INFO - Progress: 2/2 clusters processed
+2025-10-25 01:48:17,129 - INFO - Disconnected from Uptime Kuma
+2025-10-25 01:48:17,129 - INFO - ============================================================
+2025-10-25 01:48:17,129 - INFO - 📊 FINAL REPORT
+2025-10-25 01:48:17,129 - INFO - ============================================================
+2025-10-25 01:48:17,129 - INFO - Total clusters processed: 2
+2025-10-25 01:48:17,129 - INFO - Successful clusters: 2
+2025-10-25 01:48:17,129 - INFO - Failed clusters: 0
+2025-10-25 01:48:17,129 - INFO - Total monitors created: 8/8
+2025-10-25 01:48:17,129 - INFO - Success rate: 100.0%
+2025-10-25 01:48:17,129 - INFO - 🎉 All monitors created successfully!
+2025-10-25 01:52:47,144 - INFO - 🎯 Starting OpenShift Monitor Creation Process
+2025-10-25 01:52:47,144 - INFO - CSV headers: ['clusterName', 'domain', 'appsVip', 'apiVip', 'tag:env', 'group', 'bastionIp', 'odfMax']
+2025-10-25 01:52:47,144 - INFO - ✅ Successfully read 2 clusters from CSV
+2025-10-25 01:52:47,144 - INFO - Connecting to Uptime Kuma: http://localhost:3001
+2025-10-25 01:52:57,148 - ERROR - ❌ Failed to connect to Uptime Kuma: 
+2025-10-25 01:53:05,690 - INFO - 🎯 Starting OpenShift Monitor Creation Process
+2025-10-25 01:53:05,690 - INFO - CSV headers: ['clusterName', 'domain', 'appsVip', 'apiVip', 'tag:env', 'group', 'bastionIp', 'odfMax']
+2025-10-25 01:53:05,690 - INFO - ✅ Successfully read 2 clusters from CSV
+2025-10-25 01:53:05,690 - INFO - Connecting to Uptime Kuma: http://localhost:3001
+2025-10-25 01:53:05,990 - INFO - ✅ Successfully connected to Uptime Kuma
+2025-10-25 01:53:05,990 - INFO - 🔄 Processing cluster 1/2: berkay
+2025-10-25 01:53:05,990 - INFO - 🚀 Creating monitors for cluster: berkay
+2025-10-25 01:53:06,191 - INFO - 📁 Found existing top-level group: Openshift Clusters (ID: 44)
+2025-10-25 01:53:06,392 - INFO - 📁 Found existing parent group: test Openshift Clusters (ID: 45)
+2025-10-25 01:53:06,593 - INFO - 📁 Found existing group: berkay (ID: 46)
+2025-10-25 01:53:07,019 - INFO - ✅ Created monitor: berkay API-LB (ID: 58) -> https://api.berkay.hometest.office.local:22623/healthz
+2025-10-25 01:53:07,449 - INFO - ✅ Created monitor: berkay API-vIP (ID: 59) -> https://10.10.1.11:22623/healthz
+2025-10-25 01:53:07,863 - INFO - ✅ Created monitor: berkay APPS-LB (ID: 60) -> https://console-openshift-console.apps.berkay.hometest.office.local:1936/healthz/ready
+2025-10-25 01:53:08,291 - INFO - ✅ Created monitor: berkay APPS-vIP (ID: 61) -> https://10.10.1.10:1936/healthz/ready
+2025-10-25 01:53:08,291 - INFO - 📊 Cluster berkay: 4/4 monitors created successfully
+2025-10-25 01:53:08,291 - INFO - ✅ Cluster berkay: All monitors created successfully
+2025-10-25 01:53:08,291 - INFO - Progress: 1/2 clusters processed
+2025-10-25 01:53:08,291 - INFO - 🔄 Processing cluster 2/2: sevda
+2025-10-25 01:53:08,291 - INFO - 🚀 Creating monitors for cluster: sevda
+2025-10-25 01:53:08,492 - INFO - 📁 Found existing parent group: prod Openshift Clusters (ID: 51)
+2025-10-25 01:53:08,693 - INFO - 📁 Found existing group: sevda (ID: 52)
+2025-10-25 01:53:09,106 - INFO - ✅ Created monitor: sevda API-LB (ID: 62) -> https://api.sevda.homeprod.ofprod.local:22623/healthz
+2025-10-25 01:53:09,532 - INFO - ✅ Created monitor: sevda API-vIP (ID: 63) -> https://10.11.1.2:22623/healthz
+2025-10-25 01:53:09,944 - INFO - ✅ Created monitor: sevda APPS-LB (ID: 64) -> https://console-openshift-console.apps.sevda.homeprod.ofprod.local:1936/healthz/ready
+2025-10-25 01:53:10,370 - INFO - ✅ Created monitor: sevda APPS-vIP (ID: 65) -> https://10.11.1.1:1936/healthz/ready
+2025-10-25 01:53:10,370 - INFO - 📊 Cluster sevda: 4/4 monitors created successfully
+2025-10-25 01:53:10,370 - INFO - ✅ Cluster sevda: All monitors created successfully
+2025-10-25 01:53:10,370 - INFO - Progress: 2/2 clusters processed
+2025-10-25 01:53:10,370 - INFO - 🔄 Starting synchronization with CSV...
+2025-10-25 01:53:10,370 - INFO - 📋 CSV clusters: {'berkay', 'sevda'}
+2025-10-25 01:53:10,370 - INFO - 📋 CSV environments: {'test', 'prod'}
+2025-10-25 01:53:10,570 - INFO - 📁 Found 'Openshift Clusters' group (ID: 44)
+2025-10-25 01:53:10,570 - INFO - ✅ All monitors are in sync with CSV
+2025-10-25 01:53:10,571 - INFO - Disconnected from Uptime Kuma
+2025-10-25 01:53:10,571 - INFO - ============================================================
+2025-10-25 01:53:10,571 - INFO - 📊 FINAL REPORT
+2025-10-25 01:53:10,571 - INFO - ============================================================
+2025-10-25 01:53:10,571 - INFO - Total clusters processed: 2
+2025-10-25 01:53:10,571 - INFO - Successful clusters: 2
+2025-10-25 01:53:10,571 - INFO - Failed clusters: 0
+2025-10-25 01:53:10,571 - INFO - Total monitors created: 8/8
+2025-10-25 01:53:10,571 - INFO - Success rate: 100.0%
+2025-10-25 01:53:10,571 - INFO - 🎉 All monitors created successfully!
+2025-10-25 01:55:05,470 - INFO - 🎯 Starting OpenShift Monitor Creation Process
+2025-10-25 01:55:05,470 - INFO - CSV headers: ['clusterName', 'domain', 'appsVip', 'apiVip', 'tag:env', 'group', 'bastionIp', 'odfMax']
+2025-10-25 01:55:05,470 - INFO - ✅ Successfully read 1 clusters from CSV
+2025-10-25 01:55:05,470 - INFO - Connecting to Uptime Kuma: http://localhost:3001
+2025-10-25 01:55:05,642 - INFO - ✅ Successfully connected to Uptime Kuma
+2025-10-25 01:55:05,642 - INFO - 🔄 Processing cluster 1/1: berkay
+2025-10-25 01:55:05,642 - INFO - 🚀 Creating monitors for cluster: berkay
+2025-10-25 01:55:05,843 - INFO - 📁 Found existing top-level group: Openshift Clusters (ID: 44)
+2025-10-25 01:55:06,044 - INFO - 📁 Found existing parent group: test Openshift Clusters (ID: 45)
+2025-10-25 01:55:06,245 - INFO - 📁 Found existing group: berkay (ID: 46)
+2025-10-25 01:55:06,657 - INFO - ✅ Created monitor: berkay API-LB (ID: 66) -> https://api.berkay.hometest.office.local:22623/healthz
+2025-10-25 01:55:07,067 - INFO - ✅ Created monitor: berkay API-vIP (ID: 67) -> https://10.10.1.11:22623/healthz
+2025-10-25 01:55:07,481 - INFO - ✅ Created monitor: berkay APPS-LB (ID: 68) -> https://console-openshift-console.apps.berkay.hometest.office.local:1936/healthz/ready
+2025-10-25 01:55:07,905 - INFO - ✅ Created monitor: berkay APPS-vIP (ID: 69) -> https://10.10.1.10:1936/healthz/ready
+2025-10-25 01:55:07,906 - INFO - 📊 Cluster berkay: 4/4 monitors created successfully
+2025-10-25 01:55:07,906 - INFO - ✅ Cluster berkay: All monitors created successfully
+2025-10-25 01:55:07,906 - INFO - Progress: 1/1 clusters processed
+2025-10-25 01:55:07,906 - INFO - 🔄 Starting synchronization with CSV...
+2025-10-25 01:55:07,907 - INFO - 📋 CSV clusters: {'berkay'}
+2025-10-25 01:55:07,907 - INFO - 📋 CSV environments: {'test'}
+2025-10-25 01:55:08,108 - INFO - 📁 Found 'Openshift Clusters' group (ID: 44)
+2025-10-25 01:55:08,108 - INFO - 🗑️ Environment group 'prod Openshift Clusters' not in CSV
+2025-10-25 01:55:08,108 - INFO - 🗑️ Cluster group 'sevda' not in CSV
+2025-10-25 01:55:08,108 - INFO - 🗑️ Monitor 'sevda API-LB' belongs to removed cluster 'sevda'
+2025-10-25 01:55:08,108 - INFO - 🗑️ Monitor 'sevda API-vIP' belongs to removed cluster 'sevda'
+2025-10-25 01:55:08,108 - INFO - 🗑️ Monitor 'sevda APPS-LB' belongs to removed cluster 'sevda'
+2025-10-25 01:55:08,108 - INFO - 🗑️ Monitor 'sevda APPS-vIP' belongs to removed cluster 'sevda'
+2025-10-25 01:55:08,108 - INFO - 🗑️ Monitor 'sevda API-LB' belongs to removed cluster 'sevda'
+2025-10-25 01:55:08,108 - INFO - 🗑️ Monitor 'sevda API-vIP' belongs to removed cluster 'sevda'
+2025-10-25 01:55:08,108 - INFO - 🗑️ Monitor 'sevda APPS-LB' belongs to removed cluster 'sevda'
+2025-10-25 01:55:08,108 - INFO - 🗑️ Monitor 'sevda APPS-vIP' belongs to removed cluster 'sevda'
+2025-10-25 01:55:08,108 - INFO - 🗑️ Found 10 orphaned items to delete
+2025-10-25 01:55:08,320 - INFO - 🗑️ Deleted monitor: sevda API-LB (ID: 53)
+2025-10-25 01:55:08,527 - INFO - 🗑️ Deleted monitor: sevda API-vIP (ID: 54)
+2025-10-25 01:55:08,731 - INFO - 🗑️ Deleted monitor: sevda APPS-LB (ID: 55)
+2025-10-25 01:55:08,938 - INFO - 🗑️ Deleted monitor: sevda APPS-vIP (ID: 56)
+2025-10-25 01:55:09,142 - INFO - 🗑️ Deleted monitor: sevda API-LB (ID: 62)
+2025-10-25 01:55:09,346 - INFO - 🗑️ Deleted monitor: sevda API-vIP (ID: 63)
+2025-10-25 01:55:09,554 - INFO - 🗑️ Deleted monitor: sevda APPS-LB (ID: 64)
+2025-10-25 01:55:09,757 - INFO - 🗑️ Deleted monitor: sevda APPS-vIP (ID: 65)
+2025-10-25 01:55:09,964 - INFO - 🗑️ Deleted group: prod Openshift Clusters (ID: 51)
+2025-10-25 01:55:10,170 - INFO - 🗑️ Deleted group: sevda (ID: 52)
+2025-10-25 01:55:10,170 - INFO - ✅ Sync completed - deleted 8 monitors and 2 groups
+2025-10-25 01:55:10,171 - INFO - Disconnected from Uptime Kuma
+2025-10-25 01:55:10,171 - INFO - ============================================================
+2025-10-25 01:55:10,171 - INFO - 📊 FINAL REPORT
+2025-10-25 01:55:10,171 - INFO - ============================================================
+2025-10-25 01:55:10,171 - INFO - Total clusters processed: 1
+2025-10-25 01:55:10,171 - INFO - Successful clusters: 1
+2025-10-25 01:55:10,171 - INFO - Failed clusters: 0
+2025-10-25 01:55:10,171 - INFO - Total monitors created: 4/4
+2025-10-25 01:55:10,171 - INFO - Success rate: 100.0%
+2025-10-25 01:55:10,171 - INFO - 🎉 All monitors created successfully!
+2025-10-25 01:58:50,794 - INFO - 🎯 Starting OpenShift Monitor Creation Process
+2025-10-25 01:58:50,794 - INFO - CSV headers: ['clusterName', 'domain', 'appsVip', 'apiVip', 'tag:env', 'group', 'bastionIp', 'odfMax']
+2025-10-25 01:58:50,794 - INFO - ✅ Successfully read 2 clusters from CSV
+2025-10-25 01:58:50,794 - INFO - Connecting to Uptime Kuma: http://localhost:3001
+2025-10-25 01:58:50,958 - INFO - ✅ Successfully connected to Uptime Kuma
+2025-10-25 01:58:50,958 - INFO - 🔄 Processing cluster 1/2: berkay
+2025-10-25 01:58:50,958 - INFO - 🚀 Creating monitors for cluster: berkay
+2025-10-25 01:58:51,159 - INFO - 📁 Found existing top-level group: Openshift Clusters (ID: 44)
+2025-10-25 01:58:51,360 - INFO - 📁 Found existing parent group: test Openshift Clusters (ID: 45)
+2025-10-25 01:58:51,561 - INFO - 📁 Found existing group: berkay (ID: 46)
+2025-10-25 01:58:51,974 - INFO - ✅ Created monitor: berkay API-LB (ID: 70) -> https://api.berkay.hometest.office.local:22623/healthz
+2025-10-25 01:58:52,395 - INFO - ✅ Created monitor: berkay API-vIP (ID: 71) -> https://10.10.1.11:22623/healthz
+2025-10-25 01:58:52,813 - INFO - ✅ Created monitor: berkay APPS-LB (ID: 72) -> https://console-openshift-console.apps.berkay.hometest.office.local:1936/healthz/ready
+2025-10-25 01:58:53,243 - INFO - ✅ Created monitor: berkay APPS-vIP (ID: 73) -> https://10.10.1.10:1936/healthz/ready
+2025-10-25 01:58:53,243 - INFO - 📊 Cluster berkay: 4/4 monitors created successfully
+2025-10-25 01:58:53,243 - INFO - ✅ Cluster berkay: All monitors created successfully
+2025-10-25 01:58:53,243 - INFO - Progress: 1/2 clusters processed
+2025-10-25 01:58:53,243 - INFO - 🔄 Processing cluster 2/2: sevda
+2025-10-25 01:58:53,243 - INFO - 🚀 Creating monitors for cluster: sevda
+2025-10-25 01:58:53,853 - INFO - 📁 Created new parent group: prod Openshift Clusters (ID: 74)
+2025-10-25 01:58:54,478 - INFO - 📁 Created new group: sevda (ID: 75)
+2025-10-25 01:58:54,890 - INFO - ✅ Created monitor: sevda API-LB (ID: 76) -> https://api.sevda.homeprod.ofprod.local:22623/healthz
+2025-10-25 01:58:55,302 - INFO - ✅ Created monitor: sevda API-vIP (ID: 77) -> https://10.11.1.2:22623/healthz
+2025-10-25 01:58:55,717 - INFO - ✅ Created monitor: sevda APPS-LB (ID: 78) -> https://console-openshift-console.apps.sevda.homeprod.ofprod.local:1936/healthz/ready
+2025-10-25 01:58:56,128 - INFO - ✅ Created monitor: sevda APPS-vIP (ID: 79) -> https://10.11.1.1:1936/healthz/ready
+2025-10-25 01:58:56,128 - INFO - 📊 Cluster sevda: 4/4 monitors created successfully
+2025-10-25 01:58:56,128 - INFO - ✅ Cluster sevda: All monitors created successfully
+2025-10-25 01:58:56,128 - INFO - Progress: 2/2 clusters processed
+2025-10-25 01:58:56,128 - INFO - 🧹 Starting clean slate synchronization...
+2025-10-25 01:58:56,329 - INFO - 📁 Found 'Openshift Clusters' group (ID: 44)
+2025-10-25 01:58:56,329 - INFO - 🧹 Found 14 items to clean under 'Openshift Clusters'
+2025-10-25 01:58:56,329 - INFO - 🗑️ Deleting 12 monitors...
+2025-10-25 01:58:56,533 - INFO - 🗑️ Deleted monitor: berkay API-LB (ID: 47)
+2025-10-25 01:58:56,739 - INFO - 🗑️ Deleted monitor: berkay API-vIP (ID: 48)
+2025-10-25 01:58:56,942 - INFO - 🗑️ Deleted monitor: berkay APPS-LB (ID: 49)
+2025-10-25 01:58:57,148 - INFO - 🗑️ Deleted monitor: berkay APPS-vIP (ID: 50)
+2025-10-25 01:58:57,351 - INFO - 🗑️ Deleted monitor: berkay API-LB (ID: 58)
+2025-10-25 01:58:57,556 - INFO - 🗑️ Deleted monitor: berkay API-vIP (ID: 59)
+2025-10-25 01:58:57,762 - INFO - 🗑️ Deleted monitor: berkay APPS-LB (ID: 60)
+2025-10-25 01:58:57,967 - INFO - 🗑️ Deleted monitor: berkay APPS-vIP (ID: 61)
+2025-10-25 01:58:58,171 - INFO - 🗑️ Deleted monitor: berkay API-LB (ID: 66)
+2025-10-25 01:58:58,379 - INFO - 🗑️ Deleted monitor: berkay API-vIP (ID: 67)
+2025-10-25 01:58:58,582 - INFO - 🗑️ Deleted monitor: berkay APPS-LB (ID: 68)
+2025-10-25 01:58:58,787 - INFO - 🗑️ Deleted monitor: berkay APPS-vIP (ID: 69)
+2025-10-25 01:58:58,787 - INFO - 🗑️ Deleting 2 groups...
+2025-10-25 01:58:58,993 - INFO - 🗑️ Deleted group: test Openshift Clusters (ID: 45, depth: 2)
+2025-10-25 01:58:59,198 - INFO - 🗑️ Deleted group: berkay (ID: 46, depth: 1)
+2025-10-25 01:58:59,198 - INFO - ✅ Clean slate deletion completed: 12 monitors + 2 groups
+2025-10-25 01:58:59,198 - INFO - ✅ Clean slate completed - ready for fresh creation
+2025-10-25 01:58:59,199 - INFO - Disconnected from Uptime Kuma
+2025-10-25 01:58:59,199 - INFO - ============================================================
+2025-10-25 01:58:59,199 - INFO - 📊 FINAL REPORT
+2025-10-25 01:58:59,199 - INFO - ============================================================
+2025-10-25 01:58:59,199 - INFO - Total clusters processed: 2
+2025-10-25 01:58:59,199 - INFO - Successful clusters: 2
+2025-10-25 01:58:59,199 - INFO - Failed clusters: 0
+2025-10-25 01:58:59,199 - INFO - Total monitors created: 8/8
+2025-10-25 01:58:59,199 - INFO - Success rate: 100.0%
+2025-10-25 01:58:59,199 - INFO - 🎉 All monitors created successfully!
+2025-10-25 01:59:58,285 - INFO - 🎯 Starting OpenShift Monitor Creation Process
+2025-10-25 01:59:58,285 - INFO - CSV headers: ['clusterName', 'domain', 'appsVip', 'apiVip', 'tag:env', 'group', 'bastionIp', 'odfMax']
+2025-10-25 01:59:58,286 - INFO - ✅ Successfully read 2 clusters from CSV
+2025-10-25 01:59:58,286 - INFO - Connecting to Uptime Kuma: http://localhost:3001
+2025-10-25 02:00:08,290 - ERROR - ❌ Failed to connect to Uptime Kuma: 
+2025-10-25 02:00:11,991 - INFO - 🎯 Starting OpenShift Monitor Creation Process
+2025-10-25 02:00:11,991 - INFO - CSV headers: ['clusterName', 'domain', 'appsVip', 'apiVip', 'tag:env', 'group', 'bastionIp', 'odfMax']
+2025-10-25 02:00:11,991 - INFO - ✅ Successfully read 2 clusters from CSV
+2025-10-25 02:00:11,991 - INFO - Connecting to Uptime Kuma: http://localhost:3001
+2025-10-25 02:00:12,107 - INFO - ✅ Successfully connected to Uptime Kuma
+2025-10-25 02:00:12,107 - INFO - 🧹 Starting clean slate synchronization...
+2025-10-25 02:00:12,308 - INFO - 📁 Found 'Openshift Clusters' group (ID: 44)
+2025-10-25 02:00:12,308 - INFO - 🧹 Found 6 items to clean under 'Openshift Clusters'
+2025-10-25 02:00:12,308 - INFO - 🗑️ Deleting 4 monitors...
+2025-10-25 02:00:12,511 - INFO - 🗑️ Deleted monitor: sevda API-LB (ID: 76)
+2025-10-25 02:00:12,716 - INFO - 🗑️ Deleted monitor: sevda API-vIP (ID: 77)
+2025-10-25 02:00:12,920 - INFO - 🗑️ Deleted monitor: sevda APPS-LB (ID: 78)
+2025-10-25 02:00:13,127 - INFO - 🗑️ Deleted monitor: sevda APPS-vIP (ID: 79)
+2025-10-25 02:00:13,127 - INFO - 🗑️ Deleting 2 groups...
+2025-10-25 02:00:13,331 - INFO - 🗑️ Deleted group: prod Openshift Clusters (ID: 74, depth: 2)
+2025-10-25 02:00:13,536 - INFO - 🗑️ Deleted group: sevda (ID: 75, depth: 1)
+2025-10-25 02:00:13,536 - INFO - ✅ Clean slate deletion completed: 4 monitors + 2 groups
+2025-10-25 02:00:13,536 - INFO - ✅ Clean slate completed - ready for fresh creation
+2025-10-25 02:00:13,536 - INFO - 🔄 Processing cluster 1/2: berkay
+2025-10-25 02:00:13,536 - INFO - 🚀 Creating monitors for cluster: berkay
+2025-10-25 02:00:14,149 - INFO - 📁 Created new parent group: test Openshift Clusters (ID: 80)
+2025-10-25 02:00:14,774 - INFO - 📁 Created new group: berkay (ID: 81)
+2025-10-25 02:00:15,186 - INFO - ✅ Created monitor: berkay API-LB (ID: 82) -> https://api.berkay.hometest.office.local:22623/healthz
+2025-10-25 02:00:15,612 - INFO - ✅ Created monitor: berkay API-vIP (ID: 83) -> https://10.10.1.11:22623/healthz
+2025-10-25 02:00:16,027 - INFO - ✅ Created monitor: berkay APPS-LB (ID: 84) -> https://console-openshift-console.apps.berkay.hometest.office.local:1936/healthz/ready
+2025-10-25 02:00:16,441 - INFO - ✅ Created monitor: berkay APPS-vIP (ID: 85) -> https://10.10.1.10:1936/healthz/ready
+2025-10-25 02:00:16,441 - INFO - 📊 Cluster berkay: 4/4 monitors created successfully
+2025-10-25 02:00:16,441 - INFO - ✅ Cluster berkay: All monitors created successfully
+2025-10-25 02:00:16,441 - INFO - Progress: 1/2 clusters processed
+2025-10-25 02:00:16,442 - INFO - 🔄 Processing cluster 2/2: sevda
+2025-10-25 02:00:16,442 - INFO - 🚀 Creating monitors for cluster: sevda
+2025-10-25 02:00:16,642 - INFO - 📁 Found existing parent group: prod Openshift Clusters (ID: 74)
+2025-10-25 02:00:16,843 - INFO - 📁 Found existing group: sevda (ID: 75)
+2025-10-25 02:00:17,246 - ERROR - ❌ Failed to create monitor sevda API-LB: insert into `monitor` (`accepted_statuscodes_json`, `auth_method`, `body`, `conditions`, `database_connection_string`, `description`, `dns_resolve_server`, `dns_resolve_type`, `expiry_notification`, `headers`, `hostname`, `http_body_encoding`, `ignore_tls`, `interval`, `kafka_producer_brokers`, `kafka_producer_sasl_options`, `maxredirects`, `maxretries`, `method`, `mqtt_password`, `mqtt_success_message`, `mqtt_topic`, `mqtt_username`, `name`, `packet_size`, `parent`, `port`, `proxy_id`, `rabbitmq_nodes`, `resend_interval`, `retry_interval`, `timeout`, `type`, `upside_down`, `url`, `user_id`) values ('[\"200\"]', '', NULL, DEFAULT, NULL, NULL, '1.1.1.1', 'A', true, NULL, NULL, 'json', true, 60, DEFAULT, DEFAULT, 10, 2, 'GET', '', '', '', '', 'sevda API-LB', 56, 75, NULL, NULL, DEFAULT, 0, 60, 48, 'http', false, 'https://api.sevda.homeprod.ofprod.local:22623/healthz', 1) - Cannot add or update a child row: a foreign key constraint fails (`kuma`.`monitor`, CONSTRAINT `monitor_parent_foreign` FOREIGN KEY (`parent`) REFERENCES `monitor` (`id`) ON DELETE SET NULL ON UPDATE CASCADE)
+2025-10-25 02:00:17,648 - ERROR - ❌ Failed to create monitor sevda API-vIP: insert into `monitor` (`accepted_statuscodes_json`, `auth_method`, `body`, `conditions`, `database_connection_string`, `description`, `dns_resolve_server`, `dns_resolve_type`, `expiry_notification`, `headers`, `hostname`, `http_body_encoding`, `ignore_tls`, `interval`, `kafka_producer_brokers`, `kafka_producer_sasl_options`, `maxredirects`, `maxretries`, `method`, `mqtt_password`, `mqtt_success_message`, `mqtt_topic`, `mqtt_username`, `name`, `packet_size`, `parent`, `port`, `proxy_id`, `rabbitmq_nodes`, `resend_interval`, `retry_interval`, `timeout`, `type`, `upside_down`, `url`, `user_id`) values ('[\"200\"]', '', NULL, DEFAULT, NULL, NULL, '1.1.1.1', 'A', true, NULL, NULL, 'json', true, 60, DEFAULT, DEFAULT, 10, 2, 'GET', '', '', '', '', 'sevda API-vIP', 56, 75, NULL, NULL, DEFAULT, 0, 60, 48, 'http', false, 'https://10.11.1.2:22623/healthz', 1) - Cannot add or update a child row: a foreign key constraint fails (`kuma`.`monitor`, CONSTRAINT `monitor_parent_foreign` FOREIGN KEY (`parent`) REFERENCES `monitor` (`id`) ON DELETE SET NULL ON UPDATE CASCADE)
+2025-10-25 02:00:18,051 - ERROR - ❌ Failed to create monitor sevda APPS-LB: insert into `monitor` (`accepted_statuscodes_json`, `auth_method`, `body`, `conditions`, `database_connection_string`, `description`, `dns_resolve_server`, `dns_resolve_type`, `expiry_notification`, `headers`, `hostname`, `http_body_encoding`, `ignore_tls`, `interval`, `kafka_producer_brokers`, `kafka_producer_sasl_options`, `maxredirects`, `maxretries`, `method`, `mqtt_password`, `mqtt_success_message`, `mqtt_topic`, `mqtt_username`, `name`, `packet_size`, `parent`, `port`, `proxy_id`, `rabbitmq_nodes`, `resend_interval`, `retry_interval`, `timeout`, `type`, `upside_down`, `url`, `user_id`) values ('[\"200\"]', '', NULL, DEFAULT, NULL, NULL, '1.1.1.1', 'A', true, NULL, NULL, 'json', true, 60, DEFAULT, DEFAULT, 10, 2, 'GET', '', '', '', '', 'sevda APPS-LB', 56, 75, NULL, NULL, DEFAULT, 0, 60, 48, 'http', false, 'https://console-openshift-console.apps.sevda.homeprod.ofprod.local:1936/healthz/ready', 1) - Cannot add or update a child row: a foreign key constraint fails (`kuma`.`monitor`, CONSTRAINT `monitor_parent_foreign` FOREIGN KEY (`parent`) REFERENCES `monitor` (`id`) ON DELETE SET NULL ON UPDATE CASCADE)
+2025-10-25 02:00:18,453 - ERROR - ❌ Failed to create monitor sevda APPS-vIP: insert into `monitor` (`accepted_statuscodes_json`, `auth_method`, `body`, `conditions`, `database_connection_string`, `description`, `dns_resolve_server`, `dns_resolve_type`, `expiry_notification`, `headers`, `hostname`, `http_body_encoding`, `ignore_tls`, `interval`, `kafka_producer_brokers`, `kafka_producer_sasl_options`, `maxredirects`, `maxretries`, `method`, `mqtt_password`, `mqtt_success_message`, `mqtt_topic`, `mqtt_username`, `name`, `packet_size`, `parent`, `port`, `proxy_id`, `rabbitmq_nodes`, `resend_interval`, `retry_interval`, `timeout`, `type`, `upside_down`, `url`, `user_id`) values ('[\"200\"]', '', NULL, DEFAULT, NULL, NULL, '1.1.1.1', 'A', true, NULL, NULL, 'json', true, 60, DEFAULT, DEFAULT, 10, 2, 'GET', '', '', '', '', 'sevda APPS-vIP', 56, 75, NULL, NULL, DEFAULT, 0, 60, 48, 'http', false, 'https://10.11.1.1:1936/healthz/ready', 1) - Cannot add or update a child row: a foreign key constraint fails (`kuma`.`monitor`, CONSTRAINT `monitor_parent_foreign` FOREIGN KEY (`parent`) REFERENCES `monitor` (`id`) ON DELETE SET NULL ON UPDATE CASCADE)
+2025-10-25 02:00:18,454 - INFO - 📊 Cluster sevda: 0/4 monitors created successfully
+2025-10-25 02:00:18,454 - WARNING - ⚠️ Cluster sevda: Failed monitors: ['API-LB', 'API-vIP', 'APPS-LB', 'APPS-vIP']
+2025-10-25 02:00:18,454 - INFO - Progress: 2/2 clusters processed
+2025-10-25 02:00:18,454 - INFO - Disconnected from Uptime Kuma
+2025-10-25 02:00:18,454 - INFO - ============================================================
+2025-10-25 02:00:18,454 - INFO - 📊 FINAL REPORT
+2025-10-25 02:00:18,454 - INFO - ============================================================
+2025-10-25 02:00:18,454 - INFO - Total clusters processed: 2
+2025-10-25 02:00:18,454 - INFO - Successful clusters: 1
+2025-10-25 02:00:18,454 - INFO - Failed clusters: 1
+2025-10-25 02:00:18,454 - INFO - Total monitors created: 4/8
+2025-10-25 02:00:18,454 - INFO - Success rate: 50.0%
+2025-10-25 02:00:18,454 - WARNING - ⚠️ Some monitors failed to create. Check logs for details.
+2025-10-25 02:04:41,796 - INFO - 🎯 Starting OpenShift Monitor Creation Process
+2025-10-25 02:04:41,796 - INFO - CSV headers: ['clusterName', 'domain', 'appsVip', 'apiVip', 'tag:env', 'group', 'bastionIp', 'odfMax']
+2025-10-25 02:04:41,796 - INFO - ✅ Successfully read 2 clusters from CSV
+2025-10-25 02:04:41,796 - INFO - Connecting to Uptime Kuma: http://localhost:3001
+2025-10-25 02:04:41,905 - INFO - ✅ Successfully connected to Uptime Kuma
+2025-10-25 02:04:41,905 - INFO - 🧹 Starting clean slate synchronization...
+2025-10-25 02:04:42,106 - INFO - 📁 Found 'Openshift Clusters' group (ID: 44)
+2025-10-25 02:04:42,106 - INFO - 🧹 Found 5 items to clean under 'Openshift Clusters'
+2025-10-25 02:04:42,106 - INFO - 🗑️ Deleting 3 monitors...
+2025-10-25 02:04:42,324 - INFO - 🗑️ Deleted monitor: berkay API-LB (ID: 82)
+2025-10-25 02:04:42,528 - INFO - 🗑️ Deleted monitor: berkay APPS-LB (ID: 84)
+2025-10-25 02:04:42,735 - INFO - 🗑️ Deleted monitor: berkay APPS-vIP (ID: 85)
+2025-10-25 02:04:42,735 - INFO - 🗑️ Deleting 2 groups...
+2025-10-25 02:04:42,939 - INFO - 🗑️ Deleted group: test Openshift Clusters (ID: 80, depth: 2)
+2025-10-25 02:04:43,144 - INFO - 🗑️ Deleted group: berkay (ID: 81, depth: 1)
+2025-10-25 02:04:43,145 - INFO - ✅ Clean slate deletion completed: 3 monitors + 2 groups
+2025-10-25 02:04:43,145 - INFO - ✅ Clean slate completed - ready for fresh creation
+2025-10-25 02:04:43,145 - INFO - 🔄 Processing cluster 1/2: tberkay22
+2025-10-25 02:04:43,145 - INFO - 🚀 Creating monitors for cluster: tberkay22
+2025-10-25 02:04:43,345 - INFO - 📁 Found existing parent group: test Openshift Clusters (ID: 80)
+2025-10-25 02:04:43,948 - ERROR - ❌ Failed to create group for tberkay22: insert into `monitor` (`accepted_statuscodes_json`, `auth_method`, `body`, `conditions`, `database_connection_string`, `description`, `dns_resolve_server`, `dns_resolve_type`, `expiry_notification`, `headers`, `hostname`, `http_body_encoding`, `ignore_tls`, `interval`, `kafka_producer_brokers`, `kafka_producer_sasl_options`, `maxredirects`, `maxretries`, `method`, `mqtt_password`, `mqtt_success_message`, `mqtt_topic`, `mqtt_username`, `name`, `packet_size`, `parent`, `port`, `proxy_id`, `rabbitmq_nodes`, `resend_interval`, `retry_interval`, `timeout`, `type`, `upside_down`, `url`, `user_id`) values ('[\"200-299\"]', '', NULL, DEFAULT, NULL, 'OpenShift Cluster: tberkay22', '1.1.1.1', 'A', false, NULL, NULL, 'json', false, 60, DEFAULT, DEFAULT, 10, 1, 'GET', '', '', '', '', 'tberkay22', 56, 80, NULL, NULL, DEFAULT, 0, 60, 48, 'group', false, NULL, 1) - Cannot add or update a child row: a foreign key constraint fails (`kuma`.`monitor`, CONSTRAINT `monitor_parent_foreign` FOREIGN KEY (`parent`) REFERENCES `monitor` (`id`) ON DELETE SET NULL ON UPDATE CASCADE)
+2025-10-25 02:04:43,948 - ERROR - ❌ Cannot create monitors for tberkay22: Group creation failed
+2025-10-25 02:04:43,948 - WARNING - ⚠️ Cluster tberkay22: Failed monitors: []
+2025-10-25 02:04:43,948 - INFO - Progress: 1/2 clusters processed
+2025-10-25 02:04:43,948 - INFO - 🔄 Processing cluster 2/2: psevda12
+2025-10-25 02:04:43,948 - INFO - 🚀 Creating monitors for cluster: psevda12
+2025-10-25 02:04:44,573 - INFO - 📁 Created new parent group: prod Openshift Clusters (ID: 91)
+2025-10-25 02:04:45,200 - INFO - 📁 Created new group: psevda12 (ID: 92)
+2025-10-25 02:04:45,627 - INFO - ✅ Created monitor: psevda12 API-LB (ID: 93) -> https://api.psevda12.homeprod.ofprod.local:22623/healthz
+2025-10-25 02:04:46,053 - INFO - ✅ Created monitor: psevda12 API-vIP (ID: 94) -> https://10.11.1.2:22623/healthz
+2025-10-25 02:04:46,481 - INFO - ✅ Created monitor: psevda12 APPS-LB (ID: 95) -> https://console-openshift-console.apps.psevda12.homeprod.ofprod.local:1936/healthz/ready
+2025-10-25 02:04:46,908 - INFO - ✅ Created monitor: psevda12 APPS-vIP (ID: 96) -> https://10.11.1.1:1936/healthz/ready
+2025-10-25 02:04:46,908 - INFO - 📊 Cluster psevda12: 4/4 monitors created successfully
+2025-10-25 02:04:46,908 - INFO - ✅ Cluster psevda12: All monitors created successfully
+2025-10-25 02:04:46,908 - INFO - Progress: 2/2 clusters processed
+2025-10-25 02:04:46,908 - INFO - Disconnected from Uptime Kuma
+2025-10-25 02:04:46,908 - INFO - ============================================================
+2025-10-25 02:04:46,908 - INFO - 📊 FINAL REPORT
+2025-10-25 02:04:46,908 - INFO - ============================================================
+2025-10-25 02:04:46,908 - INFO - Total clusters processed: 2
+2025-10-25 02:04:46,908 - INFO - Successful clusters: 1
+2025-10-25 02:04:46,908 - INFO - Failed clusters: 1
+2025-10-25 02:04:46,908 - INFO - Total monitors created: 4/8
+2025-10-25 02:04:46,908 - INFO - Success rate: 50.0%
+2025-10-25 02:04:46,908 - WARNING - ⚠️ Some monitors failed to create. Check logs for details.
+2025-10-25 02:06:04,309 - INFO - 🎯 Starting OpenShift Monitor Creation Process
+2025-10-25 02:06:04,309 - INFO - CSV headers: ['clusterName', 'domain', 'appsVip', 'apiVip', 'tag:env', 'group', 'bastionIp', 'odfMax']
+2025-10-25 02:06:04,309 - INFO - ✅ Successfully read 2 clusters from CSV
+2025-10-25 02:06:04,309 - INFO - Connecting to Uptime Kuma: http://localhost:3001
+2025-10-25 02:06:14,313 - ERROR - ❌ Failed to connect to Uptime Kuma: 
+2025-10-25 02:06:18,503 - INFO - 🎯 Starting OpenShift Monitor Creation Process
+2025-10-25 02:06:18,503 - INFO - CSV headers: ['clusterName', 'domain', 'appsVip', 'apiVip', 'tag:env', 'group', 'bastionIp', 'odfMax']
+2025-10-25 02:06:18,503 - INFO - ✅ Successfully read 2 clusters from CSV
+2025-10-25 02:06:18,503 - INFO - Connecting to Uptime Kuma: http://localhost:3001
+2025-10-25 02:06:18,626 - INFO - ✅ Successfully connected to Uptime Kuma
+2025-10-25 02:06:18,626 - INFO - 🧹 Starting clean slate synchronization...
+2025-10-25 02:06:18,826 - INFO - 📁 Found 'Openshift Clusters' group (ID: 44)
+2025-10-25 02:06:18,826 - INFO - 🧹 Found 6 items to clean under 'Openshift Clusters'
+2025-10-25 02:06:18,827 - INFO - 🗑️ Deleting 4 monitors...
+2025-10-25 02:06:19,031 - INFO - 🗑️ Deleted monitor: psevda12 API-LB (ID: 93)
+2025-10-25 02:06:19,235 - INFO - 🗑️ Deleted monitor: psevda12 API-vIP (ID: 94)
+2025-10-25 02:06:19,441 - INFO - 🗑️ Deleted monitor: psevda12 APPS-LB (ID: 95)
+2025-10-25 02:06:19,645 - INFO - 🗑️ Deleted monitor: psevda12 APPS-vIP (ID: 96)
+2025-10-25 02:06:19,645 - INFO - 🗑️ Deleting 2 groups...
+2025-10-25 02:06:19,848 - INFO - 🗑️ Deleted group: prod Openshift Clusters (ID: 91, depth: 2)
+2025-10-25 02:06:20,053 - INFO - 🗑️ Deleted group: psevda12 (ID: 92, depth: 1)
+2025-10-25 02:06:20,053 - INFO - ✅ Clean slate deletion completed: 4 monitors + 2 groups
+2025-10-25 02:06:20,053 - INFO - ✅ Clean slate completed - ready for fresh creation
+2025-10-25 02:06:20,053 - INFO - 🔄 Processing cluster 1/2: tberkay22
+2025-10-25 02:06:20,053 - INFO - 🚀 Creating monitors for cluster: tberkay22
+2025-10-25 02:06:20,254 - INFO - 📁 Found existing top-level group: Openshift Clusters (ID: 44)
+2025-10-25 02:06:20,880 - INFO - 📁 Created new parent group: test Openshift Clusters (ID: 97)
+2025-10-25 02:06:21,492 - INFO - 📁 Created new group: tberkay22 (ID: 98)
+2025-10-25 02:06:21,917 - INFO - ✅ Created monitor: tberkay22 API-LB (ID: 99) -> https://api.tberkay22.hometest.office.local:22623/healthz
+2025-10-25 02:06:22,335 - INFO - ✅ Created monitor: tberkay22 API-vIP (ID: 100) -> https://10.10.1.11:22623/healthz
+2025-10-25 02:06:22,750 - INFO - ✅ Created monitor: tberkay22 APPS-LB (ID: 101) -> https://console-openshift-console.apps.tberkay22.hometest.office.local:1936/healthz/ready
+2025-10-25 02:06:23,163 - INFO - ✅ Created monitor: tberkay22 APPS-vIP (ID: 102) -> https://10.10.1.10:1936/healthz/ready
+2025-10-25 02:06:23,163 - INFO - 📊 Cluster tberkay22: 4/4 monitors created successfully
+2025-10-25 02:06:23,163 - INFO - ✅ Cluster tberkay22: All monitors created successfully
+2025-10-25 02:06:23,163 - INFO - Progress: 1/2 clusters processed
+2025-10-25 02:06:23,163 - INFO - 🔄 Processing cluster 2/2: psevda12
+2025-10-25 02:06:23,163 - INFO - 🚀 Creating monitors for cluster: psevda12
+2025-10-25 02:06:23,364 - INFO - 📁 Found existing parent group: prod Openshift Clusters (ID: 91)
+2025-10-25 02:06:23,564 - INFO - 📁 Found existing group: psevda12 (ID: 92)
+2025-10-25 02:06:23,967 - ERROR - ❌ Failed to create monitor psevda12 API-LB: insert into `monitor` (`accepted_statuscodes_json`, `auth_method`, `body`, `conditions`, `database_connection_string`, `description`, `dns_resolve_server`, `dns_resolve_type`, `expiry_notification`, `headers`, `hostname`, `http_body_encoding`, `ignore_tls`, `interval`, `kafka_producer_brokers`, `kafka_producer_sasl_options`, `maxredirects`, `maxretries`, `method`, `mqtt_password`, `mqtt_success_message`, `mqtt_topic`, `mqtt_username`, `name`, `packet_size`, `parent`, `port`, `proxy_id`, `rabbitmq_nodes`, `resend_interval`, `retry_interval`, `timeout`, `type`, `upside_down`, `url`, `user_id`) values ('[\"200\"]', '', NULL, DEFAULT, NULL, NULL, '1.1.1.1', 'A', true, NULL, NULL, 'json', true, 60, DEFAULT, DEFAULT, 10, 2, 'GET', '', '', '', '', 'psevda12 API-LB', 56, 92, NULL, NULL, DEFAULT, 0, 60, 48, 'http', false, 'https://api.psevda12.homeprod.ofprod.local:22623/healthz', 1) - Cannot add or update a child row: a foreign key constraint fails (`kuma`.`monitor`, CONSTRAINT `monitor_parent_foreign` FOREIGN KEY (`parent`) REFERENCES `monitor` (`id`) ON DELETE SET NULL ON UPDATE CASCADE)
+2025-10-25 02:06:24,369 - ERROR - ❌ Failed to create monitor psevda12 API-vIP: insert into `monitor` (`accepted_statuscodes_json`, `auth_method`, `body`, `conditions`, `database_connection_string`, `description`, `dns_resolve_server`, `dns_resolve_type`, `expiry_notification`, `headers`, `hostname`, `http_body_encoding`, `ignore_tls`, `interval`, `kafka_producer_brokers`, `kafka_producer_sasl_options`, `maxredirects`, `maxretries`, `method`, `mqtt_password`, `mqtt_success_message`, `mqtt_topic`, `mqtt_username`, `name`, `packet_size`, `parent`, `port`, `proxy_id`, `rabbitmq_nodes`, `resend_interval`, `retry_interval`, `timeout`, `type`, `upside_down`, `url`, `user_id`) values ('[\"200\"]', '', NULL, DEFAULT, NULL, NULL, '1.1.1.1', 'A', true, NULL, NULL, 'json', true, 60, DEFAULT, DEFAULT, 10, 2, 'GET', '', '', '', '', 'psevda12 API-vIP', 56, 92, NULL, NULL, DEFAULT, 0, 60, 48, 'http', false, 'https://10.11.1.2:22623/healthz', 1) - Cannot add or update a child row: a foreign key constraint fails (`kuma`.`monitor`, CONSTRAINT `monitor_parent_foreign` FOREIGN KEY (`parent`) REFERENCES `monitor` (`id`) ON DELETE SET NULL ON UPDATE CASCADE)
+2025-10-25 02:06:24,772 - ERROR - ❌ Failed to create monitor psevda12 APPS-LB: insert into `monitor` (`accepted_statuscodes_json`, `auth_method`, `body`, `conditions`, `database_connection_string`, `description`, `dns_resolve_server`, `dns_resolve_type`, `expiry_notification`, `headers`, `hostname`, `http_body_encoding`, `ignore_tls`, `interval`, `kafka_producer_brokers`, `kafka_producer_sasl_options`, `maxredirects`, `maxretries`, `method`, `mqtt_password`, `mqtt_success_message`, `mqtt_topic`, `mqtt_username`, `name`, `packet_size`, `parent`, `port`, `proxy_id`, `rabbitmq_nodes`, `resend_interval`, `retry_interval`, `timeout`, `type`, `upside_down`, `url`, `user_id`) values ('[\"200\"]', '', NULL, DEFAULT, NULL, NULL, '1.1.1.1', 'A', true, NULL, NULL, 'json', true, 60, DEFAULT, DEFAULT, 10, 2, 'GET', '', '', '', '', 'psevda12 APPS-LB', 56, 92, NULL, NULL, DEFAULT, 0, 60, 48, 'http', false, 'https://console-openshift-console.apps.psevda12.homeprod.ofprod.local:1936/healthz/ready', 1) - Cannot add or update a child row: a foreign key constraint fails (`kuma`.`monitor`, CONSTRAINT `monitor_parent_foreign` FOREIGN KEY (`parent`) REFERENCES `monitor` (`id`) ON DELETE SET NULL ON UPDATE CASCADE)
+2025-10-25 02:06:25,175 - ERROR - ❌ Failed to create monitor psevda12 APPS-vIP: insert into `monitor` (`accepted_statuscodes_json`, `auth_method`, `body`, `conditions`, `database_connection_string`, `description`, `dns_resolve_server`, `dns_resolve_type`, `expiry_notification`, `headers`, `hostname`, `http_body_encoding`, `ignore_tls`, `interval`, `kafka_producer_brokers`, `kafka_producer_sasl_options`, `maxredirects`, `maxretries`, `method`, `mqtt_password`, `mqtt_success_message`, `mqtt_topic`, `mqtt_username`, `name`, `packet_size`, `parent`, `port`, `proxy_id`, `rabbitmq_nodes`, `resend_interval`, `retry_interval`, `timeout`, `type`, `upside_down`, `url`, `user_id`) values ('[\"200\"]', '', NULL, DEFAULT, NULL, NULL, '1.1.1.1', 'A', true, NULL, NULL, 'json', true, 60, DEFAULT, DEFAULT, 10, 2, 'GET', '', '', '', '', 'psevda12 APPS-vIP', 56, 92, NULL, NULL, DEFAULT, 0, 60, 48, 'http', false, 'https://10.11.1.1:1936/healthz/ready', 1) - Cannot add or update a child row: a foreign key constraint fails (`kuma`.`monitor`, CONSTRAINT `monitor_parent_foreign` FOREIGN KEY (`parent`) REFERENCES `monitor` (`id`) ON DELETE SET NULL ON UPDATE CASCADE)
+2025-10-25 02:06:25,175 - INFO - 📊 Cluster psevda12: 0/4 monitors created successfully
+2025-10-25 02:06:25,175 - WARNING - ⚠️ Cluster psevda12: Failed monitors: ['API-LB', 'API-vIP', 'APPS-LB', 'APPS-vIP']
+2025-10-25 02:06:25,175 - INFO - Progress: 2/2 clusters processed
+2025-10-25 02:06:25,175 - INFO - Disconnected from Uptime Kuma
+2025-10-25 02:06:25,175 - INFO - ============================================================
+2025-10-25 02:06:25,175 - INFO - 📊 FINAL REPORT
+2025-10-25 02:06:25,175 - INFO - ============================================================
+2025-10-25 02:06:25,175 - INFO - Total clusters processed: 2
+2025-10-25 02:06:25,175 - INFO - Successful clusters: 1
+2025-10-25 02:06:25,175 - INFO - Failed clusters: 1
+2025-10-25 02:06:25,175 - INFO - Total monitors created: 4/8
+2025-10-25 02:06:25,175 - INFO - Success rate: 50.0%
+2025-10-25 02:06:25,175 - WARNING - ⚠️ Some monitors failed to create. Check logs for details.
+2025-10-25 02:06:49,569 - INFO - 🎯 Starting OpenShift Monitor Creation Process
+2025-10-25 02:06:49,569 - INFO - CSV headers: ['clusterName', 'domain', 'appsVip', 'apiVip', 'tag:env', 'group', 'bastionIp', 'odfMax']
+2025-10-25 02:06:49,569 - INFO - ✅ Successfully read 2 clusters from CSV
+2025-10-25 02:06:49,569 - INFO - Connecting to Uptime Kuma: http://localhost:3001
+2025-10-25 02:06:49,686 - INFO - ✅ Successfully connected to Uptime Kuma
+2025-10-25 02:06:49,686 - INFO - 🧹 Starting clean slate synchronization...
+2025-10-25 02:06:49,886 - INFO - 📁 Found 'Openshift Clusters' group (ID: 44)
+2025-10-25 02:06:49,886 - INFO - 🧹 Found 6 items to clean under 'Openshift Clusters'
+2025-10-25 02:06:49,886 - INFO - 🗑️ Deleting 4 monitors...
+2025-10-25 02:06:50,094 - INFO - 🗑️ Deleted monitor: tberkay22 API-LB (ID: 99)
+2025-10-25 02:06:50,307 - INFO - 🗑️ Deleted monitor: tberkay22 API-vIP (ID: 100)
+2025-10-25 02:06:50,511 - INFO - 🗑️ Deleted monitor: tberkay22 APPS-LB (ID: 101)
+2025-10-25 02:06:50,718 - INFO - 🗑️ Deleted monitor: tberkay22 APPS-vIP (ID: 102)
+2025-10-25 02:06:50,718 - INFO - 🗑️ Deleting 2 groups...
+2025-10-25 02:06:50,925 - INFO - 🗑️ Deleted group: test Openshift Clusters (ID: 97, depth: 2)
+2025-10-25 02:06:51,129 - INFO - 🗑️ Deleted group: tberkay22 (ID: 98, depth: 1)
+2025-10-25 02:06:51,130 - INFO - ✅ Clean slate deletion completed: 4 monitors + 2 groups
+2025-10-25 02:06:51,130 - INFO - ✅ Clean slate completed - ready for fresh creation
+2025-10-25 02:06:51,130 - INFO - 🔄 Processing cluster 1/2: tberkay22
+2025-10-25 02:06:51,130 - INFO - 🚀 Creating monitors for cluster: tberkay22
+2025-10-25 02:06:51,330 - INFO - 📁 Found existing top-level group: Openshift Clusters (ID: 44)
+2025-10-25 02:06:51,742 - INFO - 📁 Created new parent group: test Openshift Clusters (ID: 107)
+2025-10-25 02:06:52,153 - INFO - 📁 Created new group: tberkay22 (ID: 108)
+2025-10-25 02:06:52,568 - INFO - ✅ Created monitor: tberkay22 API-LB (ID: 109) -> https://api.tberkay22.hometest.office.local:22623/healthz
+2025-10-25 02:06:52,995 - INFO - ✅ Created monitor: tberkay22 API-vIP (ID: 110) -> https://10.10.1.11:22623/healthz
+2025-10-25 02:06:53,410 - INFO - ✅ Created monitor: tberkay22 APPS-LB (ID: 111) -> https://console-openshift-console.apps.tberkay22.hometest.office.local:1936/healthz/ready
+2025-10-25 02:06:53,823 - INFO - ✅ Created monitor: tberkay22 APPS-vIP (ID: 112) -> https://10.10.1.10:1936/healthz/ready
+2025-10-25 02:06:53,823 - INFO - 📊 Cluster tberkay22: 4/4 monitors created successfully
+2025-10-25 02:06:53,823 - INFO - ✅ Cluster tberkay22: All monitors created successfully
+2025-10-25 02:06:53,823 - INFO - Progress: 1/2 clusters processed
+2025-10-25 02:06:53,823 - INFO - 🔄 Processing cluster 2/2: psevda12
+2025-10-25 02:06:53,823 - INFO - 🚀 Creating monitors for cluster: psevda12
+2025-10-25 02:06:54,247 - INFO - 📁 Created new parent group: prod Openshift Clusters (ID: 113)
+2025-10-25 02:06:54,658 - INFO - 📁 Created new group: psevda12 (ID: 114)
+2025-10-25 02:06:55,085 - INFO - ✅ Created monitor: psevda12 API-LB (ID: 115) -> https://api.psevda12.homeprod.ofprod.local:22623/healthz
+2025-10-25 02:06:55,509 - INFO - ✅ Created monitor: psevda12 API-vIP (ID: 116) -> https://10.11.1.2:22623/healthz
+2025-10-25 02:06:55,920 - INFO - ✅ Created monitor: psevda12 APPS-LB (ID: 117) -> https://console-openshift-console.apps.psevda12.homeprod.ofprod.local:1936/healthz/ready
+2025-10-25 02:06:56,333 - INFO - ✅ Created monitor: psevda12 APPS-vIP (ID: 118) -> https://10.11.1.1:1936/healthz/ready
+2025-10-25 02:06:56,334 - INFO - 📊 Cluster psevda12: 4/4 monitors created successfully
+2025-10-25 02:06:56,334 - INFO - ✅ Cluster psevda12: All monitors created successfully
+2025-10-25 02:06:56,334 - INFO - Progress: 2/2 clusters processed
+2025-10-25 02:06:56,334 - INFO - Disconnected from Uptime Kuma
+2025-10-25 02:06:56,334 - INFO - ============================================================
+2025-10-25 02:06:56,334 - INFO - 📊 FINAL REPORT
+2025-10-25 02:06:56,334 - INFO - ============================================================
+2025-10-25 02:06:56,334 - INFO - Total clusters processed: 2
+2025-10-25 02:06:56,334 - INFO - Successful clusters: 2
+2025-10-25 02:06:56,334 - INFO - Failed clusters: 0
+2025-10-25 02:06:56,334 - INFO - Total monitors created: 8/8
+2025-10-25 02:06:56,334 - INFO - Success rate: 100.0%
+2025-10-25 02:06:56,334 - INFO - 🎉 All monitors created successfully!

@@ -1,0 +1,134 @@
+2025-10-25 01:34:45,934 - INFO - 🎯 Starting monitor deletion process
+2025-10-25 01:34:45,934 - INFO - Connecting to Uptime Kuma: http://localhost:3001
+2025-10-25 01:34:55,938 - ERROR - ❌ Failed to connect to Uptime Kuma: 
+2025-10-25 01:35:12,864 - INFO - 🎯 Starting monitor deletion process
+2025-10-25 01:35:12,864 - INFO - Connecting to Uptime Kuma: http://localhost:3001
+2025-10-25 01:35:12,976 - INFO - ✅ Successfully connected to Uptime Kuma
+2025-10-25 01:35:13,177 - INFO - 📊 Found 17 total items (monitors + groups)
+2025-10-25 01:35:13,177 - INFO - 📊 Found 16 monitors and 1 groups to delete
+2025-10-25 01:35:13,178 - INFO - 🔌 Disconnected from Uptime Kuma
+2025-10-25 01:35:24,386 - INFO - 🎯 Starting monitor deletion process
+2025-10-25 01:35:24,386 - INFO - Connecting to Uptime Kuma: http://localhost:3001
+2025-10-25 01:35:24,524 - INFO - ✅ Successfully connected to Uptime Kuma
+2025-10-25 01:35:24,725 - INFO - 📊 Found 17 total items (monitors + groups)
+2025-10-25 01:35:24,725 - INFO - 📊 Found 16 monitors and 1 groups to delete
+2025-10-25 01:35:24,725 - INFO - 🚀 Auto-confirmed deletion of all monitors
+2025-10-25 01:35:24,725 - INFO - 🚀 Starting deletion process...
+2025-10-25 01:35:24,726 - INFO - 🔄 Deleting 16 regular monitors...
+2025-10-25 01:35:24,726 - INFO - Progress: 1/16 - Deleting berkay API-LB
+2025-10-25 01:35:24,931 - INFO - 🗑️ Deleted monitor: berkay API-LB (ID: 6)
+2025-10-25 01:35:24,931 - INFO - Progress: 2/16 - Deleting berkay API-vIP
+2025-10-25 01:35:25,136 - INFO - 🗑️ Deleted monitor: berkay API-vIP (ID: 7)
+2025-10-25 01:35:25,136 - INFO - Progress: 3/16 - Deleting berkay APPS-LB
+2025-10-25 01:35:25,340 - INFO - 🗑️ Deleted monitor: berkay APPS-LB (ID: 8)
+2025-10-25 01:35:25,340 - INFO - Progress: 4/16 - Deleting berkay APPS-vIP
+2025-10-25 01:35:25,545 - INFO - 🗑️ Deleted monitor: berkay APPS-vIP (ID: 9)
+2025-10-25 01:35:25,546 - INFO - Progress: 5/16 - Deleting sevda API-LB
+2025-10-25 01:35:25,752 - INFO - 🗑️ Deleted monitor: sevda API-LB (ID: 10)
+2025-10-25 01:35:25,752 - INFO - Progress: 6/16 - Deleting sevda API-vIP
+2025-10-25 01:35:25,955 - INFO - 🗑️ Deleted monitor: sevda API-vIP (ID: 11)
+2025-10-25 01:35:25,955 - INFO - Progress: 7/16 - Deleting sevda APPS-LB
+2025-10-25 01:35:26,161 - INFO - 🗑️ Deleted monitor: sevda APPS-LB (ID: 12)
+2025-10-25 01:35:26,161 - INFO - Progress: 8/16 - Deleting sevda APPS-vIP
+2025-10-25 01:35:26,365 - INFO - 🗑️ Deleted monitor: sevda APPS-vIP (ID: 13)
+2025-10-25 01:35:26,365 - INFO - Progress: 9/16 - Deleting berkay API-LB
+2025-10-25 01:35:26,570 - INFO - 🗑️ Deleted monitor: berkay API-LB (ID: 14)
+2025-10-25 01:35:26,571 - INFO - Progress: 10/16 - Deleting berkay API-vIP
+2025-10-25 01:35:26,780 - INFO - 🗑️ Deleted monitor: berkay API-vIP (ID: 15)
+2025-10-25 01:35:26,780 - INFO - Progress: 11/16 - Deleting berkay APPS-LB
+2025-10-25 01:35:26,986 - INFO - 🗑️ Deleted monitor: berkay APPS-LB (ID: 16)
+2025-10-25 01:35:26,986 - INFO - Progress: 12/16 - Deleting berkay APPS-vIP
+2025-10-25 01:35:27,190 - INFO - 🗑️ Deleted monitor: berkay APPS-vIP (ID: 17)
+2025-10-25 01:35:27,190 - INFO - Progress: 13/16 - Deleting sevda API-LB
+2025-10-25 01:35:27,394 - INFO - 🗑️ Deleted monitor: sevda API-LB (ID: 18)
+2025-10-25 01:35:27,394 - INFO - Progress: 14/16 - Deleting sevda API-vIP
+2025-10-25 01:35:27,600 - INFO - 🗑️ Deleted monitor: sevda API-vIP (ID: 19)
+2025-10-25 01:35:27,600 - INFO - Progress: 15/16 - Deleting sevda APPS-LB
+2025-10-25 01:35:27,806 - INFO - 🗑️ Deleted monitor: sevda APPS-LB (ID: 20)
+2025-10-25 01:35:27,807 - INFO - Progress: 16/16 - Deleting sevda APPS-vIP
+2025-10-25 01:35:28,010 - INFO - 🗑️ Deleted monitor: sevda APPS-vIP (ID: 21)
+2025-10-25 01:35:28,010 - INFO - 🔄 Deleting 1 groups...
+2025-10-25 01:35:28,010 - INFO - Progress: 1/1 - Deleting group grup1
+2025-10-25 01:35:28,217 - INFO - 🗑️ Deleted group: grup1 (ID: 3)
+2025-10-25 01:35:28,217 - INFO - Deleted monitors: 16
+2025-10-25 01:35:28,217 - INFO - Deleted groups: 1
+2025-10-25 01:35:28,217 - INFO - Failed deletions: 0
+2025-10-25 01:35:28,217 - INFO - Total deleted: 17
+2025-10-25 01:35:28,217 - INFO - 🎉 All items deleted successfully!
+2025-10-25 01:35:28,217 - INFO - 🔌 Disconnected from Uptime Kuma
+2025-10-25 01:42:00,959 - INFO - 🎯 Starting monitor deletion process
+2025-10-25 01:42:00,959 - INFO - Connecting to Uptime Kuma: http://localhost:3001
+2025-10-25 01:42:10,963 - ERROR - ❌ Failed to connect to Uptime Kuma: 
+2025-10-25 01:42:10,963 - INFO - 🔄 Retrying connection in 2 seconds...
+2025-10-25 01:42:13,073 - INFO - ✅ Successfully connected to Uptime Kuma (retry)
+2025-10-25 01:42:13,273 - INFO - 📊 Found 10 total items (monitors + groups)
+2025-10-25 01:42:13,274 - INFO - 📊 Found 8 monitors and 2 groups to delete
+2025-10-25 01:42:13,274 - INFO - 🚀 Auto-confirmed deletion of all monitors
+2025-10-25 01:42:13,274 - INFO - 🚀 Starting deletion process...
+2025-10-25 01:42:13,274 - INFO - 🔄 Deleting 8 regular monitors...
+2025-10-25 01:42:13,274 - INFO - Progress: 1/8 - Deleting berkay API-LB
+2025-10-25 01:42:13,494 - INFO - 🗑️ Deleted monitor: berkay API-LB (ID: 24)
+2025-10-25 01:42:13,494 - INFO - Progress: 2/8 - Deleting berkay API-vIP
+2025-10-25 01:42:13,698 - INFO - 🗑️ Deleted monitor: berkay API-vIP (ID: 25)
+2025-10-25 01:42:13,698 - INFO - Progress: 3/8 - Deleting berkay APPS-LB
+2025-10-25 01:42:13,904 - INFO - 🗑️ Deleted monitor: berkay APPS-LB (ID: 26)
+2025-10-25 01:42:13,905 - INFO - Progress: 4/8 - Deleting berkay APPS-vIP
+2025-10-25 01:42:14,109 - INFO - 🗑️ Deleted monitor: berkay APPS-vIP (ID: 27)
+2025-10-25 01:42:14,109 - INFO - Progress: 5/8 - Deleting sevda API-LB
+2025-10-25 01:42:14,315 - INFO - 🗑️ Deleted monitor: sevda API-LB (ID: 28)
+2025-10-25 01:42:14,316 - INFO - Progress: 6/8 - Deleting sevda API-vIP
+2025-10-25 01:42:14,519 - INFO - 🗑️ Deleted monitor: sevda API-vIP (ID: 29)
+2025-10-25 01:42:14,519 - INFO - Progress: 7/8 - Deleting sevda APPS-LB
+2025-10-25 01:42:14,725 - INFO - 🗑️ Deleted monitor: sevda APPS-LB (ID: 30)
+2025-10-25 01:42:14,725 - INFO - Progress: 8/8 - Deleting sevda APPS-vIP
+2025-10-25 01:42:14,931 - INFO - 🗑️ Deleted monitor: sevda APPS-vIP (ID: 31)
+2025-10-25 01:42:14,932 - INFO - 🔄 Deleting 2 groups...
+2025-10-25 01:42:14,932 - INFO - Progress: 1/2 - Deleting group berkay
+2025-10-25 01:42:15,136 - INFO - 🗑️ Deleted group: berkay (ID: 22)
+2025-10-25 01:42:15,136 - INFO - Progress: 2/2 - Deleting group sevda
+2025-10-25 01:42:15,340 - INFO - 🗑️ Deleted group: sevda (ID: 23)
+2025-10-25 01:42:15,340 - INFO - Deleted monitors: 8
+2025-10-25 01:42:15,340 - INFO - Deleted groups: 2
+2025-10-25 01:42:15,340 - INFO - Failed deletions: 0
+2025-10-25 01:42:15,340 - INFO - Total deleted: 10
+2025-10-25 01:42:15,340 - INFO - 🎉 All items deleted successfully!
+2025-10-25 01:42:15,341 - INFO - 🔌 Disconnected from Uptime Kuma
+2025-10-25 01:46:52,848 - INFO - 🎯 Starting monitor deletion process
+2025-10-25 01:46:52,848 - INFO - Connecting to Uptime Kuma: http://localhost:3001
+2025-10-25 01:46:52,996 - INFO - ✅ Successfully connected to Uptime Kuma
+2025-10-25 01:46:53,197 - INFO - 📊 Found 12 total items (monitors + groups)
+2025-10-25 01:46:53,197 - INFO - 📊 Found 8 monitors and 4 groups to delete
+2025-10-25 01:46:53,197 - INFO - 🚀 Auto-confirmed deletion of all monitors
+2025-10-25 01:46:53,197 - INFO - 🚀 Starting deletion process...
+2025-10-25 01:46:53,197 - INFO - 🔄 Deleting 8 regular monitors...
+2025-10-25 01:46:53,197 - INFO - Progress: 1/8 - Deleting berkay API-LB
+2025-10-25 01:46:53,406 - INFO - 🗑️ Deleted monitor: berkay API-LB (ID: 34)
+2025-10-25 01:46:53,406 - INFO - Progress: 2/8 - Deleting berkay API-vIP
+2025-10-25 01:46:53,610 - INFO - 🗑️ Deleted monitor: berkay API-vIP (ID: 35)
+2025-10-25 01:46:53,610 - INFO - Progress: 3/8 - Deleting berkay APPS-LB
+2025-10-25 01:46:53,815 - INFO - 🗑️ Deleted monitor: berkay APPS-LB (ID: 36)
+2025-10-25 01:46:53,815 - INFO - Progress: 4/8 - Deleting berkay APPS-vIP
+2025-10-25 01:46:54,022 - INFO - 🗑️ Deleted monitor: berkay APPS-vIP (ID: 37)
+2025-10-25 01:46:54,022 - INFO - Progress: 5/8 - Deleting sevda API-LB
+2025-10-25 01:46:54,228 - INFO - 🗑️ Deleted monitor: sevda API-LB (ID: 40)
+2025-10-25 01:46:54,229 - INFO - Progress: 6/8 - Deleting sevda API-vIP
+2025-10-25 01:46:54,433 - INFO - 🗑️ Deleted monitor: sevda API-vIP (ID: 41)
+2025-10-25 01:46:54,433 - INFO - Progress: 7/8 - Deleting sevda APPS-LB
+2025-10-25 01:46:54,636 - INFO - 🗑️ Deleted monitor: sevda APPS-LB (ID: 42)
+2025-10-25 01:46:54,636 - INFO - Progress: 8/8 - Deleting sevda APPS-vIP
+2025-10-25 01:46:54,842 - INFO - 🗑️ Deleted monitor: sevda APPS-vIP (ID: 43)
+2025-10-25 01:46:54,842 - INFO - 🔄 Deleting 4 groups...
+2025-10-25 01:46:54,842 - INFO - Progress: 1/4 - Deleting group test Openshift Clusters
+2025-10-25 01:46:55,049 - INFO - 🗑️ Deleted group: test Openshift Clusters (ID: 32)
+2025-10-25 01:46:55,049 - INFO - Progress: 2/4 - Deleting group berkay
+2025-10-25 01:46:55,253 - INFO - 🗑️ Deleted group: berkay (ID: 33)
+2025-10-25 01:46:55,253 - INFO - Progress: 3/4 - Deleting group prod Openshift Clusters
+2025-10-25 01:46:55,458 - INFO - 🗑️ Deleted group: prod Openshift Clusters (ID: 38)
+2025-10-25 01:46:55,458 - INFO - Progress: 4/4 - Deleting group sevda
+2025-10-25 01:46:55,665 - INFO - 🗑️ Deleted group: sevda (ID: 39)
+2025-10-25 01:46:55,665 - INFO - Deleted monitors: 8
+2025-10-25 01:46:55,665 - INFO - Deleted groups: 4
+2025-10-25 01:46:55,665 - INFO - Failed deletions: 0
+2025-10-25 01:46:55,665 - INFO - Total deleted: 12
+2025-10-25 01:46:55,665 - INFO - 🎉 All items deleted successfully!
+2025-10-25 01:46:55,666 - INFO - 🔌 Disconnected from Uptime Kuma
